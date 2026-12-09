@@ -1,0 +1,17 @@
+# Tệp hệ điều hành
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Tệp và thư mục của trình soạn thảo
+.vscode/
+.idea/
+
+# Tệp tạm và nhật ký
+*.tmp
+*.log
+*.bak
+
+# Thư mục phụ thuộc và kết quả build
+node_modules/
+dist/
