@@ -1,21 +1,40 @@
+:root {
+  --mau-nen: #FAF3E0;
+  --mau-chu: #33291F;
+  --mau-chu-dao: #E65100;
+  --mau-trang: #FFFFFF;
+  --mau-hang-chan: #FDF8EF;
+  --mau-vien: #E0D6C2;
+  --bong-do: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
-  background-color: #FAF3E0;
-  font-family: Arial, sans-serif;
   margin: 0;
   padding: 24px;
+  background-color: var(--mau-nen);
+  color: var(--mau-chu);
+  font-family: Arial, sans-serif;
+}
+
+.dau-trang {
+  max-width: 900px;
+  margin: 0 auto 24px;
 }
 
 h1 {
-  color: #E65100;
+  margin: 0;
+  color: var(--mau-chu-dao);
   font-size: 26px;
   text-align: center;
-  margin-top: 0;
-  margin-bottom: 24px;
 }
 
 .bo-cuc {
   display: grid;
-  grid-template-columns: 220px 1fr;
+  grid-template-columns: 220px minmax(0, 1fr);
   gap: 24px;
   max-width: 900px;
   margin: 0 auto;
@@ -23,47 +42,107 @@ h1 {
 }
 
 .cot-anh img {
-  width: 100%;
-  height: auto;
   display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.cot-bang h2 {
+  margin: 0 0 12px;
+  color: var(--mau-chu-dao);
+  font-size: 20px;
 }
 
 table {
   width: 100%;
-  background-color: #FFFFFF;
+  background-color: var(--mau-trang);
   border-collapse: collapse;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--bong-do);
+}
+
+caption {
+  padding: 9px 12px;
+  color: var(--mau-chu);
+  font-weight: bold;
+  text-align: left;
 }
 
 thead th {
-  background-color: #E65100;
-  color: #FFFFFF;
-  font-weight: bold;
   padding: 9px 12px;
+  background-color: var(--mau-chu-dao);
+  color: var(--mau-trang);
+  font-weight: bold;
+  text-align: left;
 }
 
 tbody td {
   padding: 9px 12px;
-  border-bottom: 1px solid #E0D6C2;
+  border-bottom: 1px solid var(--mau-vien);
 }
 
 tbody tr:nth-child(odd) {
-  background-color: #FFFFFF;
+  background-color: var(--mau-trang);
 }
 
 tbody tr:nth-child(even) {
-  background-color: #FDF8EF;
+  background-color: var(--mau-hang-chan);
 }
 
-/* Cột 1: STT rộng 60px, căn giữa */
+tbody tr:hover {
+  background-color: #F5EBDC;
+  transition: background-color 0.2s ease;
+}
+
 th:first-child,
 td:first-child {
   width: 60px;
   text-align: center;
 }
 
-/* Cột 2: Tên món ăn căn trái */
 th:last-child,
 td:last-child {
   text-align: left;
+}
+
+/* Responsive: chuyển sang một cột trên màn hình nhỏ */
+@media (max-width: 640px) {
+  body {
+    padding: 16px;
+  }
+
+  .bo-cuc {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .cot-anh img {
+    width: min(100%, 320px);
+    margin: 0 auto;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  tbody td,
+  thead th {
+    padding: 9px;
+  }
+}
+
+/* Tự động hỗ trợ giao diện tối theo thiết lập thiết bị */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-nen: #211D19;
+    --mau-chu: #F5EDE3;
+    --mau-trang: #302923;
+    --mau-hang-chan: #3A3028;
+    --mau-vien: #57483B;
+    --bong-do: 0 8px 20px rgba(0, 0, 0, 0.25);
+  }
+
+  tbody tr:hover {
+    background-color: #514033;
+  }
 }
