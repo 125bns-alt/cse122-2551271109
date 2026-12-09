@@ -1,56 +1,71 @@
-# Bài thực hành ex06 – Các món ngon Hà Nội
+# CSE122 – Bài thực hành HTML & CSS
 
-## 1. Giới thiệu
-Bài thực hành xây dựng một trang web tĩnh giới thiệu danh sách các món ăn.
-Trang sử dụng HTML5 để tạo cấu trúc và CSS3 để trình bày giao diện.
+Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đặt trong một thư mục riêng và có README riêng để dễ xem nội dung, cấu trúc và cách chạy.
 
-## 2. Mục tiêu
-- Thực hành cấu trúc tài liệu HTML5.
-- Sử dụng các thẻ HTML ngữ nghĩa.
-- Trình bày dữ liệu bằng bảng HTML có caption và tiêu đề cột.
-- Tổ chức CSS trong một tệp riêng.
-- Tạo bố cục tương thích với màn hình máy tính và điện thoại.
+## Danh sách bài thực hành
 
-## 3. Cấu trúc thư mục
+| Bài | Nội dung | Thư mục |
+|---|---|---|
+| 01 | Trang thơ **Bốn mùa** | [ex01](./ex01/) · [README](./ex01/README.md) |
+| 02 | Banner quảng cáo tour du lịch **Hành trình Trung Hoa** | [ex02](./ex02/) · [README](./ex02/README.md) |
+| 03 | Bài viết giới thiệu **Vịnh Hạ Long** | [ex03](./ex03/) · [README](./ex03/README.md) |
+| 04 | Bài viết **Đà Nẵng – Thành phố đáng sống** | [ex04](./ex04/) · [README](./ex04/README.md) |
+| 05 | Trang giới thiệu **Công ty Hoa tươi Nhân Ái** | [ex05](./ex05/) · [README](./ex05/README.md) |
+| 06 | Bảng giới thiệu **Các món ngon Hà Nội** | [ex06](./ex06/) · [README](./ex06/README.md) |
+
+> Khi có bài thực hành mới, hãy tạo thư mục `ex07`, `ex08`, ... và thêm một tệp `README.md` bên trong thư mục của bài đó. Sau đó cập nhật danh sách ở trang README này.
+
+## Cấu trúc repository
+
 ```text
-ex06/
-├── index.html
-├── css/
-│   └── style.css
-└── images/
-    └── Bat.gif
+cse122-2551271109/
+├── README.md
+├── ex01/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   └── images/
+├── ex02/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   └── images/
+├── ex03/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   └── images/
+├── ex04/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   └── images/
+├── ex05/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   └── images/
+└── ex06/
+    ├── README.md
+    ├── index.html
+    ├── css/
+    └── images/
 ```
 
-## 4. Công nghệ sử dụng
-- HTML5: xây dựng nội dung và cấu trúc trang.
-- CSS3: định dạng màu sắc, khoảng cách, bảng và bố cục Grid.
-- CSS variables: lưu trữ các màu sắc và giá trị dùng chung.
-- Media queries: điều chỉnh bố cục theo kích thước màn hình.
+## Cách xem một bài thực hành
 
-## 5. Cách chạy
-1. Tải hoặc clone repository về máy tính.
-2. Mở thư mục `ex06`.
-3. Mở tệp `index.html` bằng trình duyệt web.
-4. Giữ nguyên thư mục `css` và `images` để các đường dẫn hoạt động.
+1. Mở thư mục bài muốn xem, ví dụ `ex01`.
+2. Đọc `README.md` trong thư mục đó để xem giới thiệu và hướng dẫn.
+3. Mở `index.html` bằng trình duyệt hoặc dùng VS Code với tiện ích Live Server.
+4. Giữ nguyên các thư mục `css` và `images` để trang hiển thị đúng.
 
-## 6. Đặc điểm giao diện
-- Có tiêu đề trang và hình ảnh minh họa.
-- Danh sách món ăn được trình bày bằng bảng.
-- Các hàng trong bảng có màu nền xen kẽ và hiệu ứng hover.
-- Trên màn hình nhỏ, bố cục chuyển từ hai cột thành một cột.
-- Hỗ trợ chế độ tối theo thiết lập giao diện của thiết bị.
+## Công nghệ
 
-## 7. Ảnh chụp giao diện
-Bổ sung ảnh chụp màn hình trang web sau khi mở tệp `ex06/index.html`.
-Có thể lưu ảnh trong thư mục `ex06/images/` và cập nhật đường dẫn ảnh tại mục này.
+- HTML5: xây dựng nội dung trang web.
+- CSS3: định dạng giao diện, bố cục và hiệu ứng.
+- Responsive Design: điều chỉnh giao diện theo kích thước màn hình ở các bài có media query.
 
-## 8. Thông tin sinh viên
-- Họ và tên: Lê Châu An
-- Mã sinh viên: 2551271109
+## Thông tin môn học
+
 - Môn học: CSE122
 - Repository: https://github.com/125bns-alt/cse122-2551271109
-
-## 9. Ghi chú
-- Tệp CSS được liên kết bằng đường dẫn tương đối `css/style.css`.
-- Ảnh minh họa được liên kết bằng đường dẫn tương đối `images/Bat.gif`.
-- Khi đổi tên tệp hoặc thư mục, cần cập nhật đường dẫn tương ứng trong HTML.
