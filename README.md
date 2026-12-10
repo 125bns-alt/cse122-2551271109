@@ -13,8 +13,9 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 05 | Trang giới thiệu **Công ty Hoa tươi Nhân Ái** | [ex05](./ex05/) · [README](./ex05/README.md) |
 | 06 | Bảng giới thiệu **Các món ngon Hà Nội** | [ex06](./ex06/) · [README](./ex06/README.md) |
 | 07 | Trang khuyến mãi **Dầu gội Double Rich** | [ex07](./ex07/) · [README](./ex07/README.md) |
+| 08 | Trang thông tin **Ai? Cái gì? Ở đâu? ...** | [ex08](./ex08/) · [README](./ex08/README.md) |
 
-> Khi có bài thực hành mới, hãy tạo thư mục `ex08`, `ex09`, ... và thêm một tệp `README.md` bên trong thư mục của bài đó. Sau đó cập nhật danh sách ở trang README này.
+> Khi có bài thực hành mới, hãy tạo thư mục `ex09`, `ex10`, ... và thêm một tệp `README.md` bên trong thư mục của bài đó. Sau đó cập nhật danh sách ở trang README này.
 
 ## Cấu trúc repository
 
@@ -22,7 +23,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 cse122-2551271109/
 ├── README.md
 ├── .gitignore
-├── ex01/ ... ex07/
+├── ex01/ ... ex08/
 │   ├── README.md
 │   ├── index.html
 │   ├── css/
@@ -31,7 +32,7 @@ cse122-2551271109/
 
 ## Cách xem một bài thực hành
 
-1. Mở thư mục bài muốn xem, ví dụ `ex07`.
+1. Mở thư mục bài muốn xem, ví dụ `ex08`.
 2. Đọc `README.md` trong thư mục đó để xem giới thiệu và hướng dẫn.
 3. Mở `index.html` bằng trình duyệt hoặc dùng VS Code với tiện ích Live Server.
 4. Giữ nguyên các thư mục `css` và `images` để trang hiển thị đúng.
