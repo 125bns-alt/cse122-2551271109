@@ -26,6 +26,8 @@ ex10/
 - HTML5 để xây dựng cấu trúc trang và biểu mẫu.
 - Các thẻ ngữ nghĩa `main`, `article`, `header`, `form`.
 - Các phần tử biểu mẫu `label`, `input`, `select`, `textarea`, `button`.
+- Thuộc tính `required` để kiểm tra các trường bắt buộc ngay trên trình duyệt.
+- Thuộc tính `autocomplete` hỗ trợ trình duyệt điền thông tin phù hợp.
 - CSS3 để định dạng màu sắc, khoảng cách và bố cục.
 - CSS Grid để sắp xếp các trường thành hai cột.
 - CSS Variables trong `:root` để quản lý màu sắc.
@@ -43,6 +45,7 @@ ex10/
 ## Ghi chú
 - Tệp CSS được liên kết tại `css/style.css`.
 - Các nội dung mẫu trong biểu mẫu được giữ nguyên.
-- Nút gửi hiện sử dụng `action="#"`, chưa kết nối máy chủ để xử lý dữ liệu.
+- Họ tên, email và nội dung là các trường bắt buộc; số điện thoại là tùy chọn.
+- Nút gửi hiện sử dụng `action="#"`, chưa kết nối máy chủ để xử lý và lưu dữ liệu.
 - Nút **Nhập lại** đưa các trường về giá trị mặc định ban đầu.
 - Bố cục tự chuyển từ hai cột sang một cột trên màn hình nhỏ.
