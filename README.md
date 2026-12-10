@@ -15,6 +15,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 07 | Trang khuyến mãi **Dầu gội Double Rich** | [ex07](./ex07/) · [README](./ex07/README.md) |
 | 08 | Trang thông tin **Ai? Cái gì? Ở đâu? ...** | [ex08](./ex08/) · [README](./ex08/README.md) |
 | 09 | Trang **Hồ sơ cá nhân (CV)** | [ex09](./ex09/) · [README](./ex09/README.md) |
+| 10 | **Form liên hệ** | [ex10](./ex10/) · [README](./ex10/README.md) |
 
 ## Cấu trúc repository
 
@@ -22,7 +23,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 cse122-2551271109/
 ├── README.md
 ├── .gitignore
-├── ex01/ ... ex09/
+├── ex01/ ... ex10/
 │   ├── README.md
 │   ├── index.html
 │   └── css/
