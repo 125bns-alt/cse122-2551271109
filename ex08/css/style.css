@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;                
+  background: #E8EEF5;              
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;                    
+}
+
+.khung {
+  max-width: 1040px;                 
+  margin: 0 auto;
+  background: #FFFFFF;
+}
+
+
+header {
+  padding: 14px 22px;               
+  border-bottom: 2px solid #1668C1;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;                   
+  color: #1668C1;
+}
+
+
+.than {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+}
+
+
+nav {
+  padding: 14px 16px;                
+  background: #F6FAFF;               
+  border-right: 1px solid #DCE6F4;   
+}
+
+.nhan {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #777777;                    
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 5px 0;
+  font-size: 16px;
+  color: #1668C1;
+  text-decoration: none;
+}
+
+
+main {
+  padding: 26px 24px 20px;          
+}
+
+section {
+  margin-bottom: 8px;                
+}
+
+
+section h2 {
+  margin: 0 0 10px;
+  padding: 6px 12px;
+  background: #1668C1;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+
+article {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 20px;                         
+  align-items: start;
+  padding: 12px 0;
+  border-bottom: 1px dotted #CBD9EE; 
+}
+
+article h3 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  color: #1668C1;
+}
+
+article p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+article img {
+  display: block;
+  width: 140px;
+  border-radius: 6px;               
+}
+
+
+.ve-dau-trang {
+  margin: 8px 0 0;
+  text-align: right;
+  font-size: 13px;
+}
+
+.ve-dau-trang a {
+  color: #1668C1;
+}
