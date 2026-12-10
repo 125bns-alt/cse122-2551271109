@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  padding: 24px 12px;                /* suy ra từ ảnh mẫu */
+  background: #F1F5FC;               /* suy ra từ ảnh mẫu */
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;                   /* suy ra từ ảnh mẫu */
+  color: #1e293b;                    /* suy ra từ ảnh mẫu */
+}
+
+/* Khung thẻ Form: <article class="the-form"> */
+.the-form {
+  width: 660px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);   /* suy ra từ ảnh mẫu */
+}
+
+/* Đầu thẻ Form: <header> */
+header {
+  padding: 20px 26px;
+  background: #0f766e;
+  color: #FFFFFF;
+}
+
+header h1 {
+  margin: 0 0 6px;
+  font-size: 22px;                   /* suy ra từ ảnh mẫu */
+}
+
+header p {
+  margin: 0;
+  font-size: 14px;                   /* suy ra từ ảnh mẫu */
+}
+
+form {
+  padding: 24px 26px;                /* suy ra từ ảnh mẫu */
+}
+
+/* Hàng 2 cột: <div class="dong-2-cot"> */
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;               /* suy ra từ ảnh mẫu */
+}
+
+.truong {
+  margin-bottom: 16px;               /* suy ra từ ảnh mẫu */
+}
+
+.dong-2-cot .truong {
+  margin-bottom: 0;
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;                   /* suy ra từ ảnh mẫu */
+  font-weight: 700;
+}
+
+/* Ô nhập, ô chọn, ô văn bản */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;                /* suy ra từ ảnh mẫu */
+  border: 1px solid #cbd5e1;         /* suy ra từ ảnh mẫu */
+  border-radius: 8px;                /* suy ra từ ảnh mẫu */
+  font-family: inherit;
+  font-size: 14px;
+}
+
+/* Hàng 4: hộp kiểm kèm nhãn */
+.dong-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;                          /* suy ra từ ảnh mẫu */
+  margin-bottom: 16px;
+}
+
+/* Hàng 5: hai nút bấm */
+.dong-nut {
+  display: flex;
+  gap: 10px;                         /* suy ra từ ảnh mẫu */
+}
+
+button {
+  padding: 10px 22px;                /* suy ra từ ảnh mẫu */
+  border: none;
+  border-radius: 8px;                /* suy ra từ ảnh mẫu */
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background: #0f766e;
+  color: #FFFFFF;
+}
+
+button[type="reset"] {
+  background: #e2e8f0;
+  color: #1e293b;                    /* suy ra từ ảnh mẫu */
+}
