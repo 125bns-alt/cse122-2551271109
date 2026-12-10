@@ -1,53 +1,72 @@
+:root {
+  --mau-chu: #1e293b;
+  --mau-nen: #F1F5FC;
+  --mau-the: #FFFFFF;
+  --mau-chinh: #0f766e;
+  --mau-chinh-hover: #115e59;
+  --mau-vien: #cbd5e1;
+  --mau-phu: #e2e8f0;
+  --bong-do: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  padding: 24px 12px;                /* suy ra từ ảnh mẫu */
-  background: #F1F5FC;               /* suy ra từ ảnh mẫu */
+  padding: 24px 12px;
+  background: var(--mau-nen);
+  color: var(--mau-chu);
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 14px;                   /* suy ra từ ảnh mẫu */
-  color: #1e293b;                    /* suy ra từ ảnh mẫu */
+  font-size: 14px;
+  line-height: 1.5;
 }
 
-/* Khung thẻ Form: <article class="the-form"> */
-.the-form {
-  width: 660px;
+.trang-lien-he {
+  width: 100%;
+  max-width: 660px;
   margin: 0 auto;
-  background: #FFFFFF;
+}
+
+.the-form {
+  width: 100%;
+  background: var(--mau-the);
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);   /* suy ra từ ảnh mẫu */
+  box-shadow: var(--bong-do);
 }
 
-/* Đầu thẻ Form: <header> */
-header {
+.dau-form {
   padding: 20px 26px;
-  background: #0f766e;
+  background: var(--mau-chinh);
   color: #FFFFFF;
 }
 
-header h1 {
+.dau-form h1 {
   margin: 0 0 6px;
-  font-size: 22px;                   /* suy ra từ ảnh mẫu */
+  font-size: 22px;
 }
 
-header p {
+.dau-form p {
   margin: 0;
-  font-size: 14px;                   /* suy ra từ ảnh mẫu */
+  font-size: 14px;
 }
 
 form {
-  padding: 24px 26px;                /* suy ra từ ảnh mẫu */
+  padding: 24px 26px;
 }
 
-/* Hàng 2 cột: <div class="dong-2-cot"> */
 .dong-2-cot {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
-  margin-bottom: 16px;               /* suy ra từ ảnh mẫu */
+  margin-bottom: 16px;
 }
 
 .truong {
-  margin-bottom: 16px;               /* suy ra từ ảnh mẫu */
+  min-width: 0;
+  margin-bottom: 16px;
 }
 
 .dong-2-cot .truong {
@@ -57,52 +76,147 @@ form {
 .truong label {
   display: block;
   margin-bottom: 6px;
-  font-size: 13px;                   /* suy ra từ ảnh mẫu */
+  font-size: 13px;
   font-weight: 700;
 }
 
-/* Ô nhập, ô chọn, ô văn bản */
-input,
-select,
-textarea {
+.truong input,
+.truong select,
+.truong textarea {
+  display: block;
   width: 100%;
-  padding: 10px 12px;                /* suy ra từ ảnh mẫu */
-  border: 1px solid #cbd5e1;         /* suy ra từ ảnh mẫu */
-  border-radius: 8px;                /* suy ra từ ảnh mẫu */
-  font-family: inherit;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--mau-vien);
+  border-radius: 8px;
+  background: var(--mau-the);
+  color: var(--mau-chu);
+  font: inherit;
   font-size: 14px;
 }
 
-/* Hàng 4: hộp kiểm kèm nhãn */
+.truong textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.truong input:focus,
+.truong select:focus,
+.truong textarea:focus {
+  outline: 2px solid var(--mau-chinh);
+  outline-offset: 2px;
+}
+
 .dong-check {
   display: flex;
   align-items: center;
-  gap: 8px;                          /* suy ra từ ảnh mẫu */
+  gap: 8px;
   margin-bottom: 16px;
 }
 
-/* Hàng 5: hai nút bấm */
+.dong-check input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--mau-chinh);
+}
+
+.dong-check label {
+  cursor: pointer;
+}
+
 .dong-nut {
   display: flex;
-  gap: 10px;                         /* suy ra từ ảnh mẫu */
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 button {
-  padding: 10px 22px;                /* suy ra từ ảnh mẫu */
+  padding: 10px 22px;
   border: none;
-  border-radius: 8px;                /* suy ra từ ảnh mẫu */
+  border-radius: 8px;
   font-family: inherit;
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 button[type="submit"] {
-  background: #0f766e;
+  background: var(--mau-chinh);
   color: #FFFFFF;
 }
 
 button[type="reset"] {
-  background: #e2e8f0;
-  color: #1e293b;                    /* suy ra từ ảnh mẫu */
+  background: var(--mau-phu);
+  color: var(--mau-chu);
+}
+
+@media (hover: hover) {
+  button:hover {
+    transform: translateY(-1px);
+  }
+
+  button[type="submit"]:hover {
+    background: var(--mau-chinh-hover);
+  }
+
+  button[type="reset"]:hover {
+    background: var(--mau-vien);
+  }
+}
+
+button:focus-visible {
+  outline: 2px solid var(--mau-chinh);
+  outline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .dau-form {
+    padding: 18px 20px;
+  }
+
+  .dau-form h1 {
+    font-size: 20px;
+  }
+
+  form {
+    padding: 20px;
+  }
+
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  form {
+    padding: 16px;
+  }
+
+  .dong-nut {
+    flex-direction: column;
+  }
+
+  .dong-nut button {
+    width: 100%;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-chu: #e5e7eb;
+    --mau-nen: #111827;
+    --mau-the: #1f2937;
+    --mau-chinh: #0f766e;
+    --mau-chinh-hover: #14b8a6;
+    --mau-vien: #475569;
+    --mau-phu: #334155;
+    --bong-do: 0 12px 30px rgba(0, 0, 0, 0.35);
+  }
 }
