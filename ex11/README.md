@@ -45,3 +45,7 @@ ex11/
 - Tệp CSS được liên kết tại `css/style.css`.
 - Các tệp ảnh được đặt trong thư mục `images`.
 - Đường dẫn ảnh trong HTML đã được chỉnh đúng phần mở rộng thực tế: JPG hoặc WEBP.
+
+## Thông tin tác giả
+- Họ và tên: Lê Châu An
+- Mã sinh viên: 
