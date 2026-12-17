@@ -1,17 +1,19 @@
 # Ex11 – Thư viện ảnh danh thắng Việt Nam
 
-## Giới thiệu
-Bài thực hành xây dựng thư viện ảnh gồm 6 danh thắng, sử dụng các thẻ `figure` và `figcaption` để trình bày hình ảnh cùng chú thích.
+## 1. Giới thiệu
+Bài thực hành xây dựng một thư viện ảnh giới thiệu 6 danh thắng tiêu biểu của Việt Nam.
+Giao diện sử dụng nền xanh đậm, tiêu đề căn giữa và bố cục ảnh dạng lưới 3 cột trên màn hình lớn.
+Mỗi ảnh được đặt trong thẻ `figure` và có chú thích bằng thẻ `figcaption`.
 
-## Nội dung trang
-- Vịnh Hạ Long.
-- Hang Sơn Đoòng.
-- Thác Bản Giốc.
-- Fansipan.
-- Đồng bằng sông Cửu Long.
-- Động Phong Nha.
+## 2. Nội dung trang
+- Hình 1: Vịnh Hạ Long.
+- Hình 2: Hang Sơn Đoòng.
+- Hình 3: Thác Bản Giốc.
+- Hình 4: Fansipan.
+- Hình 5: Đồng bằng sông Cửu Long.
+- Hình 6: Động Phong Nha.
 
-## Cấu trúc thư mục
+## 3. Cấu trúc thư mục
 ```text
 ex11/
 ├── README.md
@@ -20,33 +22,41 @@ ex11/
 │   └── style.css
 └── images/
     ├── 1-vinh-ha-long.jpg
-    ├── 2-son-doong.webp
-    ├── 3-thac-ban-gioc.webp
-    ├── 4-fansipan.webp
+    ├── 2-son-doong.jpg
+    ├── 3-thac-ban-gioc.jpg
+    ├── 4-fansipan.jpg
     ├── 5-mekong.jpg
     └── 6-phong-nha.jpg
 ```
 
-## Công nghệ sử dụng
-- HTML5 để xây dựng cấu trúc trang.
-- Thẻ `main` để xác định nội dung chính.
-- Thẻ `figure` và `figcaption` để nhóm ảnh và chú thích.
-- Thuộc tính `alt` để mô tả nội dung ảnh.
-- CSS Grid để sắp xếp thư viện ảnh thành các cột.
-- `object-fit: cover` để ảnh hiển thị đồng đều.
-- Media Queries để điều chỉnh bố cục trên màn hình nhỏ.
+## 4. Công nghệ và kỹ thuật sử dụng
+- HTML5 với cấu trúc tài liệu và ngôn ngữ tiếng Việt.
+- Thẻ `main`, `header` và `section` để tổ chức nội dung ngữ nghĩa.
+- Thẻ `figure` và `figcaption` để nhóm ảnh với chú thích tương ứng.
+- Thuộc tính `alt` mô tả nội dung ảnh cho công nghệ hỗ trợ.
+- Thuộc tính `width` và `height` giúp trình duyệt dự trữ không gian ảnh.
+- `loading="lazy"` và `decoding="async"` hỗ trợ tải ảnh hiệu quả.
+- CSS Grid tạo bố cục 3 cột, tự điều chỉnh còn 2 cột và 1 cột.
+- CSS Variables trong `:root` giúp quản lý màu sắc và khoảng cách.
+- `object-fit: cover` giữ ảnh đồng đều mà không làm méo ảnh.
+- Media Queries hỗ trợ hiển thị trên máy tính bảng và điện thoại.
+- Hiệu ứng hover nhẹ giúp thẻ ảnh có phản hồi trực quan.
+- `prefers-reduced-motion` hạn chế chuyển động khi người dùng yêu cầu.
 
-## Cách chạy bài
-1. Mở thư mục `ex11` bằng Visual Studio Code.
-2. Mở `index.html` bằng trình duyệt hoặc Live Server.
-3. Giữ nguyên thư mục `css` và `images` để trang hiển thị đầy đủ.
+## 5. Cách chạy bài
+1. Tải hoặc clone repository về máy.
+2. Mở thư mục `ex11` bằng Visual Studio Code.
+3. Mở tệp `index.html` bằng trình duyệt.
+4. Có thể cài tiện ích Live Server trong VS Code để chạy trang.
+5. Giữ nguyên thư mục `css` và `images` để các đường dẫn hoạt động chính xác.
 
-## Ghi chú
-- Tệp CSS được liên kết tại `css/style.css`.
-- Các tệp ảnh được đặt trong thư mục `images`.
-- Đường dẫn ảnh trong HTML đã được chỉnh đúng phần mở rộng thực tế: JPG hoặc WEBP.
+## 6. Lưu ý
+- Tệp CSS được liên kết bằng đường dẫn tương đối `css/style.css`.
+- Tất cả sáu ảnh trong thư mục `images` đều sử dụng định dạng JPG.
+- Tên tệp và phần mở rộng trong HTML phải khớp chính xác với tên tệp thực tế.
+- Trang chỉ trình bày thư viện ảnh tĩnh, không yêu cầu máy chủ hay cơ sở dữ liệu.
 
-## Thông tin tác giả
+## 7. Thông tin tác giả
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
-  
+- Môn học: CSE122
