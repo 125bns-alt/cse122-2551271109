@@ -56,7 +56,10 @@ ex11/
 - Tên tệp và phần mở rộng trong HTML phải khớp chính xác với tên tệp thực tế.
 - Trang chỉ trình bày thư viện ảnh tĩnh, không yêu cầu máy chủ hay cơ sở dữ liệu.
 
-## 7. Thông tin tác giả
+## 7.Kết quả:
+- ![Demo](preview.png)
+
+## 8. Thông tin tác giả
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
 - Môn học: CSE122
