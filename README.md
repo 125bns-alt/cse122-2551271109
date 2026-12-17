@@ -50,3 +50,8 @@ cse122-2551271109/
 
 - Môn học: CSE122
 - Repository: https://github.com/125bns-alt/cse122-2551271109
+
+## Thông tin tác giả
+ - Họ và tên: Lê Châu An
+ - Mã sinh viên: 2551271109
+   
