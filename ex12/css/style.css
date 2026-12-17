@@ -5,17 +5,15 @@
   box-sizing: border-box;
 }
 
-
 body {
   margin: 0;
   padding: 40px 16px;
   min-height: 100vh;
-  background-color: #dfe7ef;            
-  background-image: url("images/Nen.gif");
+  background-color: #dfe7ef;           
+  background-image: url("images/background.gif");
   background-repeat: repeat;
   font-family: Arial, Helvetica, sans-serif;
 }
-
 
 .khung-bai {
   width: 420px;
@@ -33,7 +31,7 @@ body {
   border: 1px solid #ccc;
   border-radius: 10px;
   text-align: center;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Lora", "Times New Roman", Times, serif;   /* không dùng Georgia: thiếu chữ "ố" */
 }
 
 .to-lich .nam {
@@ -64,7 +62,7 @@ body {
 .chao {
   margin: 16px 0;
   text-align: center;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Lora", "Times New Roman", Times, serif;  
   font-size: 17px;
   font-style: italic;
   color: #C62828;
@@ -137,6 +135,7 @@ body {
   outline-offset: 2px;
 }
 
+/* ===== Thông báo lỗi (ẩn khi rỗng) ===== */
 .thong-bao {
   margin: 12px 0 0;
   text-align: center;
@@ -148,6 +147,7 @@ body {
   display: none;
 }
 
+/* ===== Màn hình rất nhỏ: cho phép biểu mẫu xuống dòng ===== */
 @media (max-width: 400px) {
   #form-lich {
     flex-wrap: wrap;
