@@ -1,1 +1,155 @@
-/* CSS cho bài thực hành ex12 */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  min-height: 100vh;
+  background-color: #dfe7ef;            
+  background-image: url("images/Nen.gif");
+  background-repeat: repeat;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 28px 24px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.25);
+}
+
+.to-lich {
+  padding: 22px 16px;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.to-lich .nam {
+  font-size: 14px;
+  color: #C62828;
+}
+
+.to-lich .thang {
+  margin-top: 2px;
+  font-size: 18px;
+  color: #1565C0;
+}
+
+.to-lich .ngay {
+  margin: 6px 0;
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.15;
+  color: #C62828;
+}
+
+.to-lich .thu {
+  font-size: 18px;
+  color: #1565C0;
+}
+
+
+.chao {
+  margin: 16px 0;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-style: italic;
+  color: #C62828;
+}
+
+#form-lich {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 12px;
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+}
+
+.o-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.o-nhap label {
+  font-size: 16px;
+  color: #000000;
+}
+
+.o-nhap input {
+  width: 70px;
+  padding: 7px 4px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.o-nhap input:focus {
+  outline: 2px solid #1565C0;
+  outline-offset: 1px;
+}
+
+.o-nhap input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.o-nhap input::-webkit-outer-spin-button,
+.o-nhap input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+#form-lich button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  background: #546E7A;
+  color: #ffffff;
+  font-size: 16px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+#form-lich button:hover {
+  background: #455A64;
+}
+
+#form-lich button:focus-visible {
+  outline: 2px solid #1565C0;
+  outline-offset: 2px;
+}
+
+.thong-bao {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: #C62828;
+}
+
+.thong-bao:empty {
+  display: none;
+}
+
+@media (max-width: 400px) {
+  #form-lich {
+    flex-wrap: wrap;
+  }
+}
