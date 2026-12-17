@@ -17,6 +17,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 09 | Trang **Hồ sơ cá nhân (CV)** | [ex09](./ex09/) · [README](./ex09/README.md) |
 | 10 | **Form liên hệ** | [ex10](./ex10/) · [README](./ex10/README.md) |
 | 11 | **Thư viện ảnh danh thắng Việt Nam** | [ex11](./ex11/) · [README](./ex11/README.md) |
+| 12 | Đang thực hiện | [ex12](./ex12/) |
 
 ## Cấu trúc repository
 
@@ -24,7 +25,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 cse122-2551271109/
 ├── README.md
 ├── .gitignore
-├── ex01/ ... ex11/
+├── ex01/ ... ex12/
 │   ├── README.md
 │   ├── index.html
 │   └── css/
