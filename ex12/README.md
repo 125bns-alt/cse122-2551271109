@@ -22,7 +22,7 @@ ex12/
 ├── js/
 │   └── script.js
 └── images/
-    ├── background.gif   (thêm ảnh nền vào đây)
+    ├── Nen.gif          (ảnh nền)
     └── .gitkeep
 ```
 
@@ -52,8 +52,8 @@ ex12/
 4. Giữ nguyên cấu trúc các thư mục `css`, `js` và `images` để đường dẫn tài nguyên hoạt động chính xác.
 
 ## 7. Lưu ý
-- Ảnh nền được tham chiếu tại `images/background.gif`. Hãy đặt đúng tệp ảnh trong thư mục `ex12/images/` để hiển thị ảnh nền; hiện repository chưa có tệp ảnh này.
-- Nếu chưa có ảnh nền, màu nền dự phòng trong CSS vẫn được hiển thị.
+- Ảnh nền `Nen.gif` được lưu trong `ex12/images/` và được gọi từ CSS bằng đường dẫn `../images/Nen.gif`.
+- Nếu ảnh nền không tải được, màu nền dự phòng trong CSS vẫn được hiển thị.
 - Ứng dụng chạy trực tiếp trên trình duyệt, không cần máy chủ hay cơ sở dữ liệu.
 - Biểu mẫu chỉ cập nhật tờ lịch trên giao diện, không gửi hoặc lưu dữ liệu lên máy chủ.
 
