@@ -56,8 +56,9 @@ ex12/
 - Nếu ảnh nền không tải được, màu nền dự phòng trong CSS vẫn được hiển thị.
 - Ứng dụng chạy trực tiếp trên trình duyệt, không cần máy chủ hay cơ sở dữ liệu.
 - Biểu mẫu chỉ cập nhật tờ lịch trên giao diện, không gửi hoặc lưu dữ liệu lên máy chủ.
-
-## 8. Thông tin sinh viên
+## 8.Giao diện
+![Demo](preview.png)
+## 9. Thông tin sinh viên
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
 - Môn học: CSE122
