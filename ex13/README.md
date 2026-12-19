@@ -53,3 +53,5 @@ ex13/
 - Các chữ số thay đổi theo thời gian thực, mỗi giây cập nhật một lần.
 - Lời chào thay đổi tương ứng với giờ hiện tại của máy tính.
 - Các ảnh LED và ảnh dấu hai chấm phải tải được, không xuất hiện biểu tượng ảnh bị lỗi.
+  ## Demo giao diện
+  ![Demo](preview.png)
