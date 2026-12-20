@@ -22,6 +22,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 14 | **Thư viện 6 kỳ quan thiên nhiên Việt Nam** – tạo nội dung thẻ bằng JavaScript | [ex14](./ex14/) · [README](./ex14/README.md) |
 | 15 | **Máy tính bỏ túi** – xử lý biểu thức, phép tính và bàn phím bằng JavaScript | [ex15](./ex15/) · [README](./ex15/README.md) |
 | 16 | **Danh sách việc cần làm (To-do List)** – thêm, đánh dấu hoàn thành, xoá và lưu công việc bằng LocalStorage | [ex16](./ex16/) · [README](./ex16/README.md) |
+| 17 | **Form đăng ký tài khoản** – kiểm tra họ tên, email, mật khẩu và xác nhận mật khẩu bằng JavaScript | [ex17](./ex17/) · [README](./ex17/README.md) |
 
 ## Cấu trúc repository
 
@@ -35,7 +36,8 @@ cse122-2551271109/
 ├── ex13/
 ├── ex14/
 ├── ex15/
-└── ex16/
+├── ex16/
+└── ex17/
     ├── README.md
     ├── index.html
     ├── css/
@@ -48,7 +50,7 @@ cse122-2551271109/
 
 ## Cách xem một bài thực hành
 
-1. Mở thư mục bài muốn xem, ví dụ `ex16`.
+1. Mở thư mục bài muốn xem, ví dụ `ex17`.
 2. Đọc `README.md` trong thư mục đó để xem giới thiệu, cấu trúc và hướng dẫn.
 3. Mở `index.html` bằng trình duyệt hoặc dùng Visual Studio Code với tiện ích Live Server.
 4. Giữ nguyên cấu trúc các thư mục và tệp đi kèm (CSS, JavaScript, hình ảnh) để trang hiển thị và hoạt động chính xác.
