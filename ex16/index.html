@@ -3,14 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Exercise 16</title>
+  <meta name="color-scheme" content="light dark">
+  <title>Danh sách việc cần làm</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
   <main>
-    <h1>Exercise 16</h1>
-    <!-- Nội dung bài tập sẽ được bổ sung tại đây. -->
+    <article class="ung-dung">
+      <header>
+        <h1>Danh sách việc cần làm</h1>
+        <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+      </header>
+
+      <form class="thanh-nhap" autocomplete="off" aria-label="Thêm công việc mới">
+        <input type="text" name="viec-moi" maxlength="200"
+               placeholder="Nhập tên công việc…" aria-label="Tên công việc mới">
+        <button type="submit" class="nut-them">Thêm</button>
+      </form>
+
+      <section class="khu-danh-sach" aria-label="Danh sách công việc">
+        <ul class="danh-sach"></ul>
+        <p class="trong" hidden>Chưa có việc nào. Nhập tên việc ở trên rồi bấm Thêm.</p>
+
+        <footer class="chan-trang" role="status" aria-live="polite"></footer>
+      </section>
+    </article>
   </main>
 
   <script src="js/script.js"></script>
