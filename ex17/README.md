@@ -41,7 +41,13 @@ Mở tệp `index.html` bằng Chrome, Edge, Firefox hoặc trình duyệt hiệ
 2. Cài tiện ích **Live Server** nếu máy chưa có.
 3. Nhấp chuột phải vào `index.html`, chọn **Open with Live Server**.
 
-Không cần cài package hoặc chạy lệnh build vì đây là bài thực hành HTML/CSS/JavaScript thuần, không sử dụng thư viện ngoài.
+Không cần cài package hoặc chạy lệnh build vì đây là bài thực hành HTML/CSS/JavaScript thuần, không sử dụng thư viện ngoài. Nếu muốn chạy qua máy chủ local, mở Terminal tại thư mục `ex17` và dùng lệnh:
+
+```bash
+python -m http.server 8000
+```
+
+Sau đó mở `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` trong Terminal để dừng máy chủ.
 
 ## Kiểm tra nhanh
 1. Để trống họ tên rồi nhập dữ liệu: hệ thống phải báo lỗi khi trường rỗng và báo hợp lệ khi nhập ít nhất 2 ký tự.
