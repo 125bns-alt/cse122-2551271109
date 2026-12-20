@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>6 kỳ quan thiên nhiên Việt Nam</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+  <!-- Đổi phiên bản để trình duyệt tải lại JavaScript mới, tránh dùng file cũ trong bộ nhớ đệm. -->
+  <script src="js/script.js?v=2" defer></script>
 </head>
 <body>
 
@@ -14,12 +15,8 @@
   </header>
 
   <main>
-
     <p class="dan-nhap">Việt Nam sở hữu nhiều kỳ quan thiên nhiên được thế giới công nhận — từ vịnh biển, hang động đến núi cao và miền sông nước.</p>
-
-    <!-- 6 thẻ <article class="the"> được script.js tạo ra từ mảng dữ liệu -->
-    <div class="luoi-ky-quan"></div>
-
+    <div class="luoi-ky-quan" aria-live="polite"></div>
   </main>
 
 </body>
