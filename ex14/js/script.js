@@ -1,6 +1,6 @@
 'use strict';
 
-// ===== Mảng dữ liệu: mỗi kỳ quan là một đối tượng =====
+// Danh sách 6 kỳ quan và đường dẫn ảnh tương đối với thư mục ex14.
 const danhSachKyQuan = [
   {
     ten: 'Vịnh Hạ Long',
@@ -34,20 +34,49 @@ const danhSachKyQuan = [
   }
 ];
 
-// ===== Tạo HTML của một thẻ từ một đối tượng =====
-// viTri bắt đầu từ 0 nên số thứ tự hiển thị là viTri + 1 (1. đến 6.)
+// Tạo một thẻ HTML cho mỗi kỳ quan.
 function taoTheKyQuan(kyQuan, viTri) {
-  return `
-    <article class="the">
-      <img src="${kyQuan.anh}" alt="${kyQuan.ten}">
-      <h2>${viTri + 1}. ${kyQuan.ten}</h2>
-      <p>${kyQuan.moTa}</p>
-    </article>`;
+  const article = document.createElement('article');
+  article.className = 'the';
+
+  const img = document.createElement('img');
+  img.src = kyQuan.anh;
+  img.alt = kyQuan.ten;
+  img.loading = 'lazy';
+
+  // Hiện thông báo nếu đường dẫn ảnh sai hoặc ảnh không tải được.
+  img.addEventListener('error', function () {
+    this.alt = 'Không tải được ảnh: ' + kyQuan.ten;
+    this.style.display = 'none';
+    console.error('Không tìm thấy ảnh:', kyQuan.anh);
+  });
+
+  const heading = document.createElement('h2');
+  heading.textContent = (viTri + 1) + '. ' + kyQuan.ten;
+
+  const description = document.createElement('p');
+  description.textContent = kyQuan.moTa;
+
+  article.append(img, heading, description);
+  return article;
 }
 
-// ===== Kết xuất: duyệt mảng, ghép các thẻ rồi đưa vào lưới =====
-const luoiKyQuan = document.querySelector('.luoi-ky-quan');
+// Kết xuất danh sách sau khi DOM đã sẵn sàng.
+function hienThiKyQuan() {
+  const luoiKyQuan = document.querySelector('.luoi-ky-quan');
 
-luoiKyQuan.innerHTML = danhSachKyQuan
-  .map(taoTheKyQuan)
-  .join('');
+  if (!luoiKyQuan) {
+    console.error('Không tìm thấy phần tử .luoi-ky-quan trong index.html');
+    return;
+  }
+
+  luoiKyQuan.replaceChildren(
+    ...danhSachKyQuan.map(taoTheKyQuan)
+  );
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', hienThiKyQuan);
+} else {
+  hienThiKyQuan();
+}
