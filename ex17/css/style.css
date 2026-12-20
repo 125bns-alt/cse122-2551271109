@@ -1,1 +1,203 @@
-/* CSS styles for EX17 */
+/* ===== Biến màu (giao diện sáng theo đề) ===== */
+:root {
+  color-scheme: light dark;
+  --nen-trang: #fff7ed;
+  --nen-khung: #ffffff;
+  --vien-khung: #fed7aa;
+  --chu: #334155;
+  --chu-phu: #64748b;
+  --cam: #c2410c;
+  --vien-input: #94a3b8;
+  --nen-input: #ffffff;
+  --chu-input: #111827;
+  --vien-loi: #dc2626;
+  --nen-loi: #fef2f2;
+  --chu-loi: #dc2626;
+  --vien-ok: #16a34a;
+  --nen-ok: #ffffff;
+  --chu-ok: #16a34a;
+  --bong: 0 14px 34px rgba(124, 45, 18, 0.12);
+}
+
+/* ===== Dark mode: nền tối, giữ nguyên ý nghĩa xanh = đúng, đỏ = sai ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-trang: #1a120b;
+    --nen-khung: #261a12;
+    --vien-khung: #7c2d12;
+    --chu: #e7e5e4;
+    --chu-phu: #a8a29e;
+    --cam: #fb923c;
+    --vien-input: #78716c;
+    --nen-input: #1c130d;
+    --chu-input: #f5f5f4;
+    --vien-loi: #f87171;
+    --nen-loi: #3b1414;
+    --chu-loi: #f87171;
+    --vien-ok: #22c55e;
+    --nen-ok: #1c130d;
+    --chu-ok: #4ade80;
+    --bong: 0 14px 34px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* ===== Thiết lập chung ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 16px;
+  background: var(--nen-trang);
+  color: var(--chu);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.4;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+/* ===== Khung biểu mẫu ===== */
+.the-dk {
+  width: 560px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 32px 40px;
+  background: var(--nen-khung);
+  border: 1px solid var(--vien-khung);
+  border-radius: 12px;
+  box-shadow: var(--bong);
+}
+
+header h1 {
+  margin: 0;
+  color: var(--cam);
+  font-size: 28px;
+}
+
+header p {
+  margin: 4px 0 20px;
+  color: var(--chu-phu);
+  font-size: 16px;
+}
+
+/* ===== Từng trường nhập ===== */
+.truong {
+  margin-bottom: 6px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid var(--vien-input);
+  border-radius: 10px;
+  background: var(--nen-input);
+  color: var(--chu-input);
+  font-size: 16px;
+}
+
+input::placeholder {
+  color: var(--chu-phu);
+}
+
+input:focus-visible {
+  outline: 3px solid var(--cam);
+  outline-offset: 2px;
+}
+
+/* Trạng thái lỗi / đúng */
+input.loi {
+  border: 2px solid var(--vien-loi);
+  background: var(--nen-loi);
+}
+
+input.ok {
+  border: 2px solid var(--vien-ok);
+  background: var(--nen-ok);
+}
+
+/* ===== Thông báo dưới ô ===== */
+.tb {
+  min-height: 24px;
+  padding-top: 4px;
+  font-size: 15px;
+}
+
+.tb.loi {
+  color: var(--chu-loi);
+}
+
+.tb.ok {
+  color: var(--chu-ok);
+}
+
+.tb-chung {
+  min-height: 24px;
+  margin: 8px 0 12px;
+  font-weight: 600;
+}
+
+/* ===== Nút Đăng ký ===== */
+.nut-dk {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #c2410c;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+.nut-dk:hover {
+  filter: brightness(1.12);
+}
+
+.nut-dk:focus-visible {
+  outline: 3px solid var(--cam);
+  outline-offset: 3px;
+}
+
+/* ===== Responsive: màn hình nhỏ (điện thoại) ===== */
+@media (max-width: 480px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .the-dk {
+    padding: 20px 16px;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+
+  header p {
+    font-size: 15px;
+  }
+
+  input {
+    padding: 11px 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nut-dk {
+    transition: none;
+  }
+}
