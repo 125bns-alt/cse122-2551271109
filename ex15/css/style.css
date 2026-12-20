@@ -138,6 +138,39 @@ body {
   background: #16a34a;
 }
 
+/* ===== Responsive: màn hình nhỏ (điện thoại) ===== */
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  .may-tinh {
+    padding: 14px;
+  }
+
+  .man-hinh {
+    margin-bottom: 12px;
+    padding: 10px 12px;
+  }
+
+  .ket-qua {
+    font-size: 30px;
+  }
+
+  .ket-qua.nho {
+    font-size: 22px;
+  }
+
+  .ban-phim {
+    gap: 8px;
+  }
+
+  .nut {
+    height: 52px;
+    font-size: 18px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .nut {
     transition: none;
