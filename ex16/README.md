@@ -11,6 +11,7 @@ Bài thực hành xây dựng ứng dụng quản lý danh sách việc cần l�
 - Xoá từng công việc; sau khi xoá, vị trí focus được chuyển hợp lý để hỗ trợ thao tác bằng bàn phím.
 - Hiển thị số công việc còn chưa hoàn thành.
 - Hiển thị thông báo khi danh sách không còn công việc nào.
+- Tự động lưu danh sách và trạng thái công việc bằng **LocalStorage**, dữ liệu vẫn còn sau khi tải lại trang hoặc mở lại trình duyệt.
 - Hỗ trợ giao diện sáng/tối theo cài đặt màu sắc của hệ điều hành.
 - Giao diện co giãn phù hợp với màn hình nhỏ.
 
@@ -31,6 +32,7 @@ ex16/
 - **CSS3:** thiết kế giao diện, màu sắc, trạng thái hoàn thành, responsive và dark mode.
 - **JavaScript:** quản lý danh sách công việc, tạo phần tử DOM và xử lý thêm, đánh dấu hoàn thành, xoá.
 - **DOM & Events:** cập nhật giao diện và xử lý sự kiện submit/click mà không tải lại trang.
+- **LocalStorage:** lưu danh sách công việc trên trình duyệt để dữ liệu không mất khi tải lại trang.
 - **Accessibility:** sử dụng nhãn ARIA, trạng thái checkbox và focus hiển thị để hỗ trợ người dùng bàn phím.
 
 ## Cách chạy
@@ -44,10 +46,12 @@ ex16/
 3. Bấm ô vuông bên cạnh một công việc: trạng thái hoàn thành được bật/tắt và số việc còn lại thay đổi.
 4. Bấm **Xoá**: công việc tương ứng bị loại khỏi danh sách.
 5. Xoá hết công việc: thông báo danh sách trống xuất hiện và số việc chưa hoàn thành về 0.
-6. Thử thu nhỏ cửa sổ trình duyệt hoặc đổi cài đặt giao diện sáng/tối của hệ điều hành.
+6. Thêm, đánh dấu hoặc xoá một công việc rồi tải lại trang: danh sách phải giữ nguyên trạng thái mới.
+7. Thử thu nhỏ cửa sổ trình duyệt hoặc đổi cài đặt giao diện sáng/tối của hệ điều hành.
 
 ## Ghi chú
-- Danh sách công việc hiện được lưu trong bộ nhớ JavaScript; tải lại trang sẽ khởi tạo lại ba công việc mẫu ban đầu.
+- Ở lần mở đầu tiên, ứng dụng hiển thị ba công việc mẫu. Sau khi người dùng thay đổi danh sách, dữ liệu được lưu trong LocalStorage của trình duyệt.
+- Nếu trình duyệt chặn LocalStorage, ứng dụng vẫn có thể thao tác trong phiên hiện tại nhưng thay đổi sẽ không được lưu sau khi tải lại trang.
 - Nội dung công việc được đưa vào trang bằng `textContent` để tránh chèn HTML ngoài ý muốn.
 - Bài thực hành chạy trực tiếp trên trình duyệt, không cần cài đặt thư viện bên ngoài.
 
