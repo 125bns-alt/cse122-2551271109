@@ -1,3 +1,260 @@
-/* CSS cho Exercise 16 */
+/* ===== Biến màu (giao diện sáng theo đề) ===== */
+:root {
+  color-scheme: light dark;
+  --nen-trang: #f5f3ff;
+  --chu: #111827;
+  --chu-phu: #6b7280;
+  --chu-xong: #9ca3af;
+  --nen-khung: #ffffff;
+  --tim: #6d28d9;
+  --vien-dong: #ede9fe;
+  --vien-input: #ddd6fe;
+  --nen-input: #ffffff;
+  --vien-o-kiem: #c4b5fd;
+  --vien-o-kiem-xong: #6d28d9;
+  --nen-xoa: #fde2e2;
+  --chu-xoa: #b91c1c;
+  --vong-focus: #6d28d9;
+  --bong: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
 
-/* Bổ sung các quy tắc định dạng tại đây. */
+/* ===== Dark mode: đổi toàn bộ bề mặt, giữ tông tím và độ tương phản ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-trang: #0f0a1f;
+    --chu: #f3f4f6;
+    --chu-phu: #a1a1aa;
+    --chu-xong: #9ca3af;
+    --nen-khung: #1c1730;
+    --vien-dong: #2e2750;
+    --vien-input: #4c3f7a;
+    --nen-input: #130f24;
+    --vien-o-kiem: #8b5cf6;
+    --vien-o-kiem-xong: #a78bfa;
+    --nen-xoa: #3f1d24;
+    --chu-xoa: #fca5a5;
+    --vong-focus: #c4b5fd;
+    --bong: 0 14px 34px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* ===== Thiết lập chung ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 16px;
+  background: var(--nen-trang);
+  color: var(--chu);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.4;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--vong-focus);
+  outline-offset: 2px;
+}
+
+/* ===== Khung ứng dụng ===== */
+.ung-dung {
+  width: 600px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: var(--nen-khung);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--bong);
+}
+
+/* ===== Thanh tiêu đề ===== */
+header {
+  padding: 18px 24px;
+  background: #6d28d9;
+  color: #ffffff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+header p {
+  margin: 4px 0 0;
+  font-size: 15px;
+  opacity: 0.92;
+}
+
+/* ===== Thanh nhập liệu ===== */
+.thanh-nhap {
+  display: flex;
+  gap: 12px;
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--vien-dong);
+}
+
+.thanh-nhap input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 16px;
+  border: 1px solid var(--vien-input);
+  border-radius: 10px;
+  background: var(--nen-input);
+  color: var(--chu);
+  font-size: 16px;
+}
+
+.thanh-nhap input::placeholder {
+  color: var(--chu-phu);
+}
+
+.nut-them {
+  padding: 0 22px;
+  border: 0;
+  border-radius: 10px;
+  background: #6d28d9;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+.nut-them:hover {
+  filter: brightness(1.15);
+}
+
+/* ===== Danh sách công việc ===== */
+.danh-sach {
+  margin: 0;
+  padding: 0 24px;
+  list-style: none;
+}
+
+.danh-sach li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--vien-dong);
+  cursor: pointer;
+}
+
+.o-kiem {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 2px solid var(--vien-o-kiem);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.ten-viec {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+/* Trạng thái hoàn thành */
+li.done .o-kiem {
+  background: #6d28d9;
+  border-color: var(--vien-o-kiem-xong);
+}
+
+li.done .ten-viec {
+  text-decoration: line-through;
+  color: var(--chu-xong);
+}
+
+/* ===== Nút Xoá ===== */
+.nut-xoa {
+  flex-shrink: 0;
+  padding: 5px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--nen-xoa);
+  color: var(--chu-xoa);
+  font-size: 14px;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+.nut-xoa:hover {
+  filter: brightness(0.95);
+}
+
+@media (prefers-color-scheme: dark) {
+  .nut-xoa:hover {
+    filter: brightness(1.2);
+  }
+}
+
+/* ===== Trạng thái rỗng & chân danh sách ===== */
+.trong {
+  margin: 0;
+  padding: 24px;
+  color: var(--chu-phu);
+  text-align: center;
+}
+
+.chan-trang {
+  padding: 18px 24px;
+  color: var(--chu-phu);
+  font-size: 15px;
+}
+
+/* ===== Responsive: màn hình nhỏ (điện thoại) ===== */
+@media (max-width: 480px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  header {
+    padding: 14px 16px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  header p {
+    font-size: 14px;
+  }
+
+  .thanh-nhap {
+    gap: 8px;
+    padding: 14px 16px;
+  }
+
+  .nut-them {
+    padding: 0 16px;
+  }
+
+  .danh-sach {
+    padding: 0 16px;
+  }
+
+  .danh-sach li {
+    gap: 10px;
+  }
+
+  .chan-trang {
+    padding: 14px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nut-them,
+  .nut-xoa {
+    transition: none;
+  }
+}
