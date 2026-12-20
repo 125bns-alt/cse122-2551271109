@@ -21,7 +21,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 13 | **Đồng hồ số điện tử LED 7 đoạn** – hiển thị thời gian thực | [ex13](./ex13/) · [README](./ex13/README.md) |
 | 14 | **Thư viện 6 kỳ quan thiên nhiên Việt Nam** – tạo nội dung thẻ bằng JavaScript | [ex14](./ex14/) · [README](./ex14/README.md) |
 | 15 | **Máy tính bỏ túi** – xử lý biểu thức, phép tính và bàn phím bằng JavaScript | [ex15](./ex15/) · [README](./ex15/README.md) |
-| 16 | **Danh sách việc cần làm (To-do List)** – thêm, đánh dấu hoàn thành và xoá công việc bằng JavaScript | [ex16](./ex16/) · [README](./ex16/README.md) |
+| 16 | **Danh sách việc cần làm (To-do List)** – thêm, đánh dấu hoàn thành, xoá và lưu công việc bằng LocalStorage | [ex16](./ex16/) · [README](./ex16/README.md) |
 
 ## Cấu trúc repository
 
