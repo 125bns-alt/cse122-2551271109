@@ -6,14 +6,48 @@
   const danhSachEl = document.querySelector('.danh-sach');
   const trongEl = document.querySelector('.trong');
   const chanTrangEl = document.querySelector('.chan-trang');
+  const khoaLuu = 'cse122-ex16-danh-sach-viec';
 
-  // Mảng trạng thái: nguồn dữ liệu duy nhất của ứng dụng
-  let danhSach = [
+  const danhSachMau = [
     { id: 1, ten: 'Đọc chương HTML5 cơ bản', done: true },
     { id: 2, ten: 'Làm bài tập CSS Grid', done: false },
     { id: 3, ten: 'Quay video OBS nộp bài', done: false }
   ];
-  let idTiepTheo = 4;
+
+  // Đọc dữ liệu đã lưu; nếu chưa có hoặc dữ liệu lỗi thì dùng danh sách mẫu.
+  function docDanhSach() {
+    try {
+      const duLieu = localStorage.getItem(khoaLuu);
+      if (duLieu === null) return danhSachMau.slice();
+
+      const parsed = JSON.parse(duLieu);
+      if (!Array.isArray(parsed)) return danhSachMau.slice();
+
+      return parsed.filter((viec) =>
+        viec &&
+        Number.isInteger(viec.id) &&
+        typeof viec.ten === 'string' &&
+        typeof viec.done === 'boolean'
+      );
+    } catch (loi) {
+      return danhSachMau.slice();
+    }
+  }
+
+  let danhSach = docDanhSach();
+  let idTiepTheo = danhSach.reduce(
+    (max, viec) => Math.max(max, viec.id),
+    0
+  ) + 1;
+
+  function luuDanhSach() {
+    try {
+      localStorage.setItem(khoaLuu, JSON.stringify(danhSach));
+    } catch (loi) {
+      // Ứng dụng vẫn hoạt động trong phiên hiện tại nếu trình duyệt chặn lưu trữ.
+      console.warn('Không thể lưu danh sách công việc vào trình duyệt.', loi);
+    }
+  }
 
   /* ---------- Tạo phần tử DOM cho một công việc ---------- */
   function taoMuc(viec) {
@@ -28,7 +62,7 @@
 
     const tenViec = document.createElement('span');
     tenViec.className = 'ten-viec';
-    tenViec.textContent = viec.ten; // textContent: an toàn, không chèn HTML
+    tenViec.textContent = viec.ten;
 
     const nutXoa = document.createElement('button');
     nutXoa.type = 'button';
@@ -58,6 +92,7 @@
     const viec = { id: idTiepTheo++, ten: ten, done: false };
     danhSach.push(viec);
     danhSachEl.appendChild(taoMuc(viec));
+    luuDanhSach();
     capNhatChanTrang();
   }
 
@@ -66,6 +101,7 @@
     if (!viec) return;
     viec.done = !viec.done;
     veTrangThai(li, viec.done);
+    luuDanhSach();
     capNhatChanTrang();
   }
 
@@ -73,14 +109,16 @@
     const ke = li.nextElementSibling || li.previousElementSibling;
     danhSach = danhSach.filter((v) => v.id !== id);
     li.remove();
+    luuDanhSach();
     capNhatChanTrang();
-    // Giữ vị trí focus cho người dùng bàn phím
+
+    // Giữ vị trí focus cho người dùng bàn phím.
     const dich = ke && ke.querySelector('.o-kiem');
     (dich || oNhapEl).focus();
   }
 
   /* ---------- Sự kiện ---------- */
-  // Form lo cả nút "Thêm" lẫn phím Enter
+  // Form xử lý cả nút "Thêm" lẫn phím Enter.
   formEl.addEventListener('submit', (e) => {
     e.preventDefault();
     const ten = oNhapEl.value.trim();
@@ -91,7 +129,7 @@
     oNhapEl.focus();
   });
 
-  // Một listener cho cả danh sách (event delegation)
+  // Một listener cho cả danh sách (event delegation).
   danhSachEl.addEventListener('click', (e) => {
     const li = e.target.closest('li');
     if (!li) return;
