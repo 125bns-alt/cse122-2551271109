@@ -1,3 +1,145 @@
-/* CSS cho Exercise 15 */
+/* ===== Thiết lập chung ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
-/* Bổ sung các quy tắc định dạng tại đây. */
+:root {
+  color-scheme: light dark;
+  --nen-trang: #e5e7eb;
+  --chu-trang: #111827;
+}
+
+/* Hỗ trợ dark mode: chỉ đổi nền body, giữ độ tương phản tốt */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-trang: #1f2937;
+    --chu-trang: #f9fafb;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 16px;
+  display: grid;
+  place-items: center;
+  background: var(--nen-trang);
+  color: var(--chu-trang);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.chi-doc-man-hinh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ===== Vỏ máy tính ===== */
+.may-tinh {
+  width: 320px;
+  max-width: 100%;
+  padding: 20px;
+  background: #111827;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Màn hình hiển thị ===== */
+.man-hinh {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  background: #022c22;
+  color: #4ade80;
+  border-radius: 10px;
+  font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  text-align: right;
+}
+
+.phep-tinh {
+  min-height: 24px;
+  font-size: 16px;
+  line-height: 24px;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.phep-tinh::-webkit-scrollbar {
+  display: none;
+}
+
+.ket-qua {
+  min-height: 44px;
+  font-size: 34px;
+  line-height: 44px;
+  overflow-wrap: anywhere;
+}
+
+.ket-qua.nho {
+  font-size: 24px;
+}
+
+/* ===== Bàn phím lưới 4 cột x 5 hàng ===== */
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.nut {
+  height: 56px;
+  border: 0;
+  border-radius: 10px;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s, transform 0.1s;
+}
+
+.nut:hover {
+  filter: brightness(1.15);
+}
+
+.nut:active,
+.nut.dang-nhan {
+  transform: scale(0.95);
+  filter: brightness(1.3);
+}
+
+.nut:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 2px;
+}
+
+.nut-so {
+  background: #25313f;
+}
+
+.nut-0 {
+  grid-column: span 2;
+}
+
+.nut-phep {
+  background: #0d6efd;
+}
+
+.nut-xoa {
+  background: #dc2626;
+}
+
+.nut-bang {
+  background: #16a34a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nut {
+    transition: none;
+  }
+}
