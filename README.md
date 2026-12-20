@@ -17,44 +17,40 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 09 | Trang **Hồ sơ cá nhân (CV)** | [ex09](./ex09/) · [README](./ex09/README.md) |
 | 10 | **Form liên hệ** | [ex10](./ex10/) · [README](./ex10/README.md) |
 | 11 | **Thư viện ảnh danh thắng Việt Nam** – sử dụng `figure` và `figcaption` | [ex11](./ex11/) · [README](./ex11/README.md) |
-| 12 | **Ứng dụng in lịch theo ngày, tháng và năm** – JavaScript Date, định dạng thứ tiếng Việt và xử lý biểu mẫu | [ex12](./ex12/) · [README](./ex12/README.md) |
-| 13 | **Đồng hồ số điện tử LED 7 đoạn** – hiển thị thời gian thực và lời chào theo giờ | [ex13](./ex13/) · [README](./ex13/README.md) |
+| 12 | **Ứng dụng in lịch theo ngày, tháng và năm** – JavaScript Date và xử lý biểu mẫu | [ex12](./ex12/) · [README](./ex12/README.md) |
+| 13 | **Đồng hồ số điện tử LED 7 đoạn** – hiển thị thời gian thực | [ex13](./ex13/) · [README](./ex13/README.md) |
+| 14 | **Thư viện 6 kỳ quan thiên nhiên Việt Nam** – tạo nội dung thẻ bằng JavaScript | [ex14](./ex14/) · [README](./ex14/README.md) |
+| 15 | **Máy tính bỏ túi** – xử lý biểu thức, phép tính và bàn phím bằng JavaScript | [ex15](./ex15/) · [README](./ex15/README.md) |
 
 ## Cấu trúc repository
 
 ```text
 cse122-2551271109/
 ├── README.md
+├── .gitignore
 ├── ex01/
-│   ├── README.md
-│   └── ...
 ├── ex02/
-│   ├── README.md
-│   └── ...
 ├── ...
-├── ex12/
-│   ├── README.md
+├── ex13/
+├── ex14/
 │   ├── index.html
 │   ├── css/
 │   ├── js/
 │   └── images/
-└── ex13/
+└── ex15/
     ├── README.md
     ├── index.html
     ├── css/
     │   └── style.css
-    ├── js/
-    │   └── script.js
-    └── images/
-        ├── 00.gif – 09.gif
-        └── colon.gif
+    └── js/
+        └── script.js
 ```
 
 *Lưu ý: Cấu trúc con có thể khác nhau tùy yêu cầu từng bài. Hãy xem README trong thư mục tương ứng để biết chính xác các tệp và tài nguyên cần thiết.*
 
 ## Cách xem một bài thực hành
 
-1. Mở thư mục bài muốn xem, ví dụ `ex13`.
+1. Mở thư mục bài muốn xem, ví dụ `ex15`.
 2. Đọc `README.md` trong thư mục đó để xem giới thiệu, cấu trúc và hướng dẫn.
 3. Mở `index.html` bằng trình duyệt hoặc dùng Visual Studio Code với tiện ích Live Server.
 4. Giữ nguyên cấu trúc các thư mục và tệp đi kèm (CSS, JavaScript, hình ảnh) để trang hiển thị và hoạt động chính xác.
@@ -62,10 +58,10 @@ cse122-2551271109/
 ## Công nghệ và kiến thức
 
 - **HTML5:** xây dựng nội dung và cấu trúc trang web.
-- **CSS3:** định dạng giao diện, màu sắc, bố cục và hiệu ứng.
-- **JavaScript:** xử lý tương tác, sự kiện, thời gian thực và cập nhật nội dung trang.
-- **Responsive Design:** điều chỉnh giao diện theo kích thước màn hình ở những bài có yêu cầu.
-- **HTML ngữ nghĩa và Accessibility:** sử dụng phần tử phù hợp, nhãn biểu mẫu và mô tả nội dung để cải thiện khả năng truy cập.
+- **CSS3:** định dạng giao diện, màu sắc, bố cục, hiệu ứng và responsive.
+- **JavaScript:** xử lý tương tác, sự kiện, dữ liệu và cập nhật nội dung trang.
+- **DOM:** truy cập và cập nhật các phần tử HTML bằng JavaScript.
+- **HTML ngữ nghĩa và Accessibility:** sử dụng phần tử phù hợp, nhãn và thuộc tính hỗ trợ khả năng truy cập.
 
 ## Thông tin môn học
 
