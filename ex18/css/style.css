@@ -1,3 +1,181 @@
-/* CSS cho Exercise 18 */
+/* ===== Biến CSS: màu sắc và bo góc dùng chung ===== */
+:root {
+  color-scheme: light dark;
+  --mau-chinh: #E65100;
+  --mau-xanh: #2E7D32;
+  --nen-xanh: #f4fbf4;
+  --mau-phu: #6b5d52;
+  --nen-trang: #fffdf8;
+  --chu: #2b2118;
+  --vien-nhat: #eadfd3;
+  --ban-kinh: 8px;
+}
 
-/* Bổ sung các quy tắc định dạng tại đây. */
+/* ===== Dark mode: đổi nền, sáng hơn màu cam/xanh để giữ độ tương phản ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-chinh: #ff8a50;
+    --mau-xanh: #81c784;
+    --nen-xanh: #14231a;
+    --mau-phu: #b8aa9d;
+    --nen-trang: #17120e;
+    --chu: #efe7df;
+    --vien-nhat: #3a2f27;
+  }
+}
+
+/* ===== Thiết lập chung ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--nen-trang);
+  color: var(--chu);
+  /* Không dùng Georgia: font này thiếu nhiều chữ Việt có dấu chồng (ầ, ấ, ồ, ố...) */
+  font-family: "Noto Serif", "Times New Roman", Times, "DejaVu Serif", serif;
+  line-height: 1.7;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 24px 8px;
+}
+
+/* ===== Tiêu đề chính 2 dòng ===== */
+h1 {
+  margin: 0 0 16px;
+  color: var(--mau-chinh);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+}
+
+/* ===== Khung bài báo: 2 cột tỉ lệ 2fr 1fr ===== */
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.cot-bai p {
+  margin: 0 0 16px;
+  text-align: justify;
+}
+
+/* Drop cap chỉ áp dụng cho đoạn văn đầu tiên */
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  padding-right: 8px;
+  color: var(--mau-chinh);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.85;
+}
+
+/* ===== Ảnh cột phải ===== */
+figure {
+  margin: 0;
+  align-self: start;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--ban-kinh);
+}
+
+/* ===== Hộp phụ <aside>: danh sách chia 2 cột ===== */
+aside {
+  margin-top: 28px;
+  padding: 16px 24px 12px;
+  border: 2px solid var(--mau-xanh);
+  border-radius: 10px;
+  background: var(--nen-xanh);
+}
+
+aside h2 {
+  margin: 0 0 8px;
+  color: var(--mau-xanh);
+  font-size: 1.15rem;
+  font-style: italic;
+  font-weight: 700;
+}
+
+aside ul {
+  margin: 0;
+  padding-left: 20px;
+  columns: 2;
+  column-gap: 32px;
+}
+
+aside li {
+  margin-bottom: 4px;
+  break-inside: avoid;
+}
+
+/* ===== Chân trang: thông tin tác giả ===== */
+.chan-trang {
+  max-width: 900px;
+  margin: 24px auto 0;
+  padding: 16px 24px 32px;
+  border-top: 1px solid var(--vien-nhat);
+  color: var(--mau-phu);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.chan-trang p {
+  margin: 0 0 4px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  figure img {
+    max-height: 360px;
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 20px 16px 4px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .cot-bai p {
+    text-align: left;
+  }
+
+  aside {
+    padding: 14px 16px 10px;
+  }
+
+  aside ul {
+    columns: 1;
+  }
+
+  .chan-trang {
+    padding: 16px 16px 24px;
+  }
+}
