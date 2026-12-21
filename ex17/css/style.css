@@ -1,4 +1,4 @@
-/* ===== Biến màu (giao diện sáng theo đề) ===== */
+
 :root {
   color-scheme: light dark;
   --nen-trang: #fff7ed;
@@ -20,7 +20,7 @@
   --bong: 0 14px 34px rgba(124, 45, 18, 0.12);
 }
 
-/* ===== Dark mode: nền tối, giữ nguyên ý nghĩa xanh = đúng, đỏ = sai ===== */
+
 @media (prefers-color-scheme: dark) {
   :root {
     --nen-trang: #1a120b;
@@ -43,7 +43,7 @@
   }
 }
 
-/* ===== Thiết lập chung ===== */
+
 *,
 *::before,
 *::after {
@@ -65,7 +65,6 @@ button {
   font: inherit;
 }
 
-/* ===== Khung biểu mẫu ===== */
 .the-dk {
   width: 560px;
   max-width: 100%;
@@ -89,7 +88,6 @@ header p {
   font-size: 16px;
 }
 
-/* ===== Từng trường nhập ===== */
 .truong {
   margin-bottom: 6px;
 }
@@ -120,7 +118,7 @@ input:focus-visible {
   outline-offset: 2px;
 }
 
-/* Trạng thái lỗi / đúng */
+
 input.loi {
   border: 2px solid var(--vien-loi);
   background: var(--nen-loi);
@@ -131,7 +129,6 @@ input.ok {
   background: var(--nen-ok);
 }
 
-/* ===== Thông báo dưới ô ===== */
 .tb {
   min-height: 24px;
   padding-top: 4px;
@@ -152,7 +149,7 @@ input.ok {
   font-weight: 600;
 }
 
-/* ===== Nút Đăng ký ===== */
+
 .nut-dk {
   width: 100%;
   padding: 14px;
