@@ -36,9 +36,25 @@ ex16/
 - **Accessibility:** sử dụng nhãn ARIA, trạng thái checkbox và focus hiển thị để hỗ trợ người dùng bàn phím.
 
 ## Cách chạy
-1. Mở thư mục `ex16`.
-2. Mở tệp `index.html` bằng trình duyệt; hoặc mở thư mục dự án trong Visual Studio Code và chạy bằng Live Server.
-3. Giữ nguyên cấu trúc `css/` và `js/` để trình duyệt tải đúng các tệp CSS và JavaScript.
+
+### Cách 1: Mở trực tiếp bằng trình duyệt
+Mở tệp `index.html` bằng Chrome, Edge, Firefox hoặc trình duyệt hiện đại khác.
+
+### Cách 2: Dùng Visual Studio Code và Live Server
+1. Mở thư mục `ex16` trong Visual Studio Code.
+2. Cài tiện ích **Live Server** nếu máy chưa có.
+3. Nhấp chuột phải vào `index.html`, chọn **Open with Live Server**.
+
+### Cách 3: Chạy máy chủ local bằng Python
+Mở Terminal tại thư mục `ex16` và chạy:
+
+```bash
+python -m http.server 8000
+```
+
+Sau đó truy cập `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` trong Terminal để dừng máy chủ.
+
+Không cần cài package hoặc chạy lệnh build vì bài thực hành sử dụng HTML, CSS và JavaScript thuần. Giữ nguyên cấu trúc `css/` và `js/` để trình duyệt tải đúng tài nguyên.
 
 ## Kiểm tra nhanh
 1. Nhập `Ôn tập HTML` rồi bấm **Thêm**: công việc mới xuất hiện trong danh sách.
@@ -50,6 +66,8 @@ ex16/
 7. Thử thu nhỏ cửa sổ trình duyệt hoặc đổi cài đặt giao diện sáng/tối của hệ điều hành.
 
 ## Ghi chú
+- JavaScript được nạp bằng thuộc tính `defer`, bảo đảm HTML được phân tích trước khi mã xử lý chạy.
+- Các phần tử DOM chính được truy vấn một lần và lưu vào biến để tái sử dụng.
 - Ở lần mở đầu tiên, ứng dụng hiển thị ba công việc mẫu. Sau khi người dùng thay đổi danh sách, dữ liệu được lưu trong LocalStorage của trình duyệt.
 - Nếu trình duyệt chặn LocalStorage, ứng dụng vẫn có thể thao tác trong phiên hiện tại nhưng thay đổi sẽ không được lưu sau khi tải lại trang.
 - Nội dung công việc được đưa vào trang bằng `textContent` để tránh chèn HTML ngoài ý muốn.
