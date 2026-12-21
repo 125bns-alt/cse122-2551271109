@@ -38,12 +38,37 @@ ex19/
 - `images/muine.jpg`: ảnh đồi cát Mũi Né.
 
 ## 6. Cách chạy
-1. Clone hoặc tải repository về máy.
-2. Mở thư mục `ex19` bằng Visual Studio Code.
-3. Mở `index.html` trực tiếp bằng trình duyệt hoặc sử dụng Live Server.
-4. Đảm bảo giữ nguyên tên file và cấu trúc thư mục, đặc biệt là đường dẫn `images/muine.jpg`.
 
-## 7. Checklist kiểm tra trước khi nộp
+### Cách 1: Mở trực tiếp bằng trình duyệt
+1. Clone hoặc tải repository về máy.
+2. Mở thư mục `ex19`.
+3. Mở tệp `index.html` bằng Chrome, Edge, Firefox hoặc trình duyệt hiện đại khác.
+
+### Cách 2: Dùng Visual Studio Code và Live Server
+1. Mở thư mục `ex19` trong Visual Studio Code.
+2. Cài tiện ích **Live Server** nếu máy chưa có.
+3. Nhấp chuột phải vào `index.html`, chọn **Open with Live Server**.
+
+### Cách 3: Chạy máy chủ local bằng Python
+Mở Terminal tại thư mục `ex19` và chạy:
+
+```bash
+python -m http.server 8000
+```
+
+Sau đó truy cập `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` trong Terminal để dừng máy chủ.
+
+Bài thực hành là trang tĩnh HTML/CSS, không cần cài package hoặc chạy lệnh build. Giữ nguyên cấu trúc thư mục và tên ảnh `images/muine.jpg` để ảnh hiển thị đúng.
+
+## 7. Ghi chú kỹ thuật
+- Ảnh chính có khai báo sẵn `width` và `height` trong HTML để trình duyệt giữ chỗ hiển thị, hạn chế layout shift khi tải ảnh.
+- Ảnh được đặt `decoding="async"`; thuộc tính `fetchpriority="high"` ưu tiên tải ảnh chính nằm ở phần đầu trang.
+- CSS sử dụng `min-width: 0` cho cột nội dung để hạn chế tràn ngang trong bố cục Grid.
+- Các giá trị màu sắc, kích thước khung và khoảng cách chính được quản lý bằng CSS Variables.
+- Dark mode tự động theo thiết lập giao diện của hệ điều hành thông qua `prefers-color-scheme`.
+- Trang không có JavaScript nên không cần tệp `script.js`, thuộc tính `defer` hoặc `package.json`.
+
+## 8. Checklist kiểm tra trước khi nộp
 - [ ] Ảnh đồi cát hiển thị, không có biểu tượng ảnh bị lỗi.
 - [ ] Ảnh nằm ở cột trái rộng 300px, bo góc 8px và có bóng đổ.
 - [ ] Tiêu đề nằm ở cột phải, màu `#C9A227`, cỡ 28px và có bóng đổ.
@@ -52,7 +77,7 @@ ex19/
 - [ ] Các từ khóa địa danh được làm nổi bật.
 - [ ] Khi thu nhỏ màn hình, ảnh và nội dung xếp thành một cột, không tràn ngang.
 
-## 8. Thông tin sinh viên
+## 9. Thông tin sinh viên
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
 - Môn học: CSE122
