@@ -65,6 +65,9 @@ Sau đó mở `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` tr
 - Tệp JavaScript được nạp bằng thuộc tính `defer` để HTML được phân tích trước khi mã JavaScript chạy.
 - Không cần `package.json` cho bài tập tĩnh không sử dụng package hoặc công cụ build.
 
+## Preview
+![Demo](preview.png)
+
 ## Thông tin tác giả
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
