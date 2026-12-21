@@ -32,9 +32,25 @@ ex15/
 - **DOM:** cập nhật nội dung màn hình và trạng thái hiển thị trực tiếp mà không tải lại trang.
 
 ## Cách chạy
-1. Mở thư mục `ex15`.
-2. Mở tệp `index.html` bằng trình duyệt; hoặc mở thư mục dự án trong Visual Studio Code và chạy `index.html bằng Live Server.
-3. Giữ nguyên cấu trúc `css/` và `js/` để trình duyệt tải được các tệp CSS và JavaScript.
+
+### Cách 1: Mở trực tiếp bằng trình duyệt
+Mở tệp `index.html` bằng Chrome, Edge, Firefox hoặc trình duyệt hiện đại khác.
+
+### Cách 2: Dùng Visual Studio Code và Live Server
+1. Mở thư mục `ex15` trong Visual Studio Code.
+2. Cài tiện ích **Live Server** nếu máy chưa có.
+3. Nhấp chuột phải vào `index.html`, chọn **Open with Live Server**.
+
+### Cách 3: Chạy máy chủ local bằng Python
+Mở Terminal tại thư mục `ex15` và chạy:
+
+```bash
+python -m http.server 8000
+```
+
+Sau đó truy cập `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` trong Terminal để dừng máy chủ.
+
+Không cần cài package hoặc chạy lệnh build vì bài thực hành sử dụng HTML, CSS và JavaScript thuần. Giữ nguyên cấu trúc `css/` và `js/` để trình duyệt tải đúng tài nguyên.
 
 ## Kiểm tra nhanh
 - Thử `12 + 8 =` (kết quả: `20`).
@@ -45,6 +61,8 @@ ex15/
 - Thử thao tác cả bằng chuột và bàn phím.
 
 ## Ghi chú
+- JavaScript được nạp bằng thuộc tính `defer`, bảo đảm HTML được phân tích trước khi mã xử lý chạy.
+- Các phần tử DOM chính được truy vấn một lần và lưu vào biến để tái sử dụng.
 - JavaScript được viết theo hướng không sử dụng `eval()`; biểu thức được phân tích và tính toán bằng các hàm riêng.
 - Các phép tính sử dụng dấu chấm (`.`) làm dấu phân cách phần thập phân.
 - Đây là bài thực hành phía trình duyệt, không cần cài đặt máy chủ hoặc thư viện bên ngoài.
