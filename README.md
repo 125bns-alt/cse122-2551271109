@@ -23,6 +23,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 15 | **Máy tính bỏ túi** – xử lý biểu thức, phép tính và bàn phím bằng JavaScript | [ex15](./ex15/) · [README](./ex15/README.md) |
 | 16 | **Danh sách việc cần làm (To-do List)** – thêm, đánh dấu hoàn thành, xoá và lưu công việc bằng LocalStorage | [ex16](./ex16/) · [README](./ex16/README.md) |
 | 17 | **Form đăng ký tài khoản** – kiểm tra họ tên, email, mật khẩu và xác nhận mật khẩu bằng JavaScript | [ex17](./ex17/) · [README](./ex17/README.md) |
+| 18 | **Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột** – CSS Grid, Drop Cap và CSS Columns | [ex18](./ex18/) · [README](./ex18/README.md) |
 
 ## Cấu trúc repository
 
@@ -33,24 +34,22 @@ cse122-2551271109/
 ├── ex01/
 ├── ex02/
 ├── ...
-├── ex13/
-├── ex14/
-├── ex15/
 ├── ex16/
-└── ex17/
+├── ex17/
+└── ex18/
     ├── README.md
     ├── index.html
     ├── css/
     │   └── style.css
-    └── js/
-        └── script.js
+    └── images/
+        └── Diendien.jpg
 ```
 
 *Lưu ý: Cấu trúc con có thể khác nhau tùy yêu cầu từng bài. Hãy xem README trong thư mục tương ứng để biết chính xác các tệp và tài nguyên cần thiết.*
 
 ## Cách xem một bài thực hành
 
-1. Mở thư mục bài muốn xem, ví dụ `ex17`.
+1. Mở thư mục bài muốn xem, ví dụ `ex18`.
 2. Đọc `README.md` trong thư mục đó để xem giới thiệu, cấu trúc và hướng dẫn.
 3. Mở `index.html` bằng trình duyệt hoặc dùng Visual Studio Code với tiện ích Live Server.
 4. Giữ nguyên cấu trúc các thư mục và tệp đi kèm (CSS, JavaScript, hình ảnh) để trang hiển thị và hoạt động chính xác.
