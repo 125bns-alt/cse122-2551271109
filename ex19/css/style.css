@@ -1,3 +1,153 @@
-/* CSS cho bài thực hành EX19 */
+/* ===== Biến CSS: màu sắc, bo góc, bóng đổ dùng chung ===== */
+:root {
+  color-scheme: light dark;
+  --mau-vang: #C9A227;
+  --mau-cam: #E07B00;
+  --mau-do: #C62828;
+  --mau-phu: #6b5d52;
+  --nen-trang: #ffffff;
+  --chu: #2b2118;
+  --vien-nhat: #eadfd3;
+  --ban-kinh: 8px;
+  --bong-anh: 0 10px 25px rgba(0, 0, 0, 0.25);
+  --bong-chu: 2px 2px 0 rgba(0, 0, 0, 0.12), 4px 6px 12px rgba(0, 0, 0, 0.25);
+}
 
-/* Bổ sung các quy tắc định dạng tại đây. */
+/* ===== Dark mode: đổi nền, giữ độ tương phản cho chữ và từ khóa ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-do: #ff8a80;
+    --mau-phu: #b8aa9d;
+    --nen-trang: #14110d;
+    --chu: #efe7df;
+    --vien-nhat: #3a2f27;
+    --bong-anh: 0 10px 25px rgba(0, 0, 0, 0.7);
+    --bong-chu: 2px 2px 0 rgba(0, 0, 0, 0.7), 4px 6px 12px rgba(0, 0, 0, 0.9);
+  }
+}
+
+/* ===== Thiết lập chung ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--nen-trang);
+  color: var(--chu);
+  /* Không dùng Georgia vì thiếu nhiều chữ Việt có dấu chồng */
+  font-family: "Noto Serif", "Times New Roman", Times, "DejaVu Serif", serif;
+  line-height: 1.7;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 48px 24px 8px;
+}
+
+/* ===== Bố cục 2 cột: ảnh trái 300px, chữ phải 1fr ===== */
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* ===== Cột trái: ảnh ===== */
+.cot-trai {
+  margin: 0;
+}
+
+.cot-trai img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--ban-kinh);
+  box-shadow: var(--bong-anh);
+}
+
+/* ===== Cột phải: tiêu đề + khung nội dung ===== */
+h1 {
+  margin: 0 0 16px;
+  color: var(--mau-vang);
+  font-size: 28px;
+  line-height: 1.25;
+  text-shadow: var(--bong-chu);
+}
+
+.khung-noi-dung {
+  padding: 20px 24px 8px;
+  border: 2px dashed var(--mau-cam);
+  border-radius: var(--ban-kinh);
+}
+
+.khung-noi-dung p {
+  margin: 0 0 16px;
+  text-align: justify;
+}
+
+/* Từ khóa địa danh được tô nổi bật */
+.dia-danh {
+  background: none;
+  color: var(--mau-do);
+  font-weight: 700;
+}
+
+/* ===== Chân trang: thông tin tác giả ===== */
+.chan-trang {
+  max-width: 1000px;
+  margin: 32px auto 0;
+  padding: 16px 24px 32px;
+  border-top: 1px solid var(--vien-nhat);
+  color: var(--mau-phu);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.chan-trang p {
+  margin: 0 0 4px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  main {
+    padding-top: 32px;
+  }
+
+  .bo-cuc {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .cot-trai img {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 20px 16px 4px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .khung-noi-dung {
+    padding: 16px 16px 4px;
+  }
+
+  .khung-noi-dung p {
+    text-align: left;
+  }
+
+  .chan-trang {
+    padding: 16px 16px 24px;
+  }
+}
