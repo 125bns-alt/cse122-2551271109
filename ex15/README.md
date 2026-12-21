@@ -65,7 +65,7 @@ Không cần cài package hoặc chạy lệnh build vì bài thực hành sử 
 - Các phần tử DOM chính được truy vấn một lần và lưu vào biến để tái sử dụng.
 - JavaScript được viết theo hướng không sử dụng `eval()`; biểu thức được phân tích và tính toán bằng các hàm riêng.
 - Các phép tính sử dụng dấu chấm (`.`) làm dấu phân cách phần thập phân.
-- Đây là bài thực hành phía trình duyệt, không cần cài đặt máy chủ hoặc thư viện bên ngoài.
+- Đây là bài thực hành phía trình duyệt, không cần cài đặt thư viện bên ngoài hoặc công cụ build.
 
 ## Thông tin tác giả
 - Họ và tên: Lê Châu An
