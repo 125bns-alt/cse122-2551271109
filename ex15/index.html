@@ -6,16 +6,17 @@
   <meta name="color-scheme" content="light dark">
   <title>Máy tính bỏ túi</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
   <main>
     <h1 class="chi-doc-man-hinh">Máy tính bỏ túi</h1>
 
-    <div class="may-tinh">
-      <div class="man-hinh">
-        <div class="phep-tinh"></div>
-        <div class="ket-qua" role="status" aria-live="polite">0</div>
-      </div>
+    <section class="may-tinh" aria-label="Máy tính bỏ túi">
+      <section class="man-hinh" aria-label="Màn hình máy tính">
+        <div class="phep-tinh" aria-label="Biểu thức đang nhập"></div>
+        <output class="ket-qua" aria-live="polite" aria-label="Kết quả">0</output>
+      </section>
 
       <div class="ban-phim" role="group" aria-label="Bàn phím máy tính">
         <button type="button" class="nut nut-xoa" data-gia-tri="xoa" aria-label="Xóa hết">C</button>
@@ -42,9 +43,7 @@
         <button type="button" class="nut nut-so" data-gia-tri="." aria-label="Dấu chấm thập phân">.</button>
         <button type="button" class="nut nut-bang" data-gia-tri="bang" aria-label="Bằng">=</button>
       </div>
-    </div>
+    </section>
   </main>
-
-  <script src="js/script.js"></script>
 </body>
 </html>
