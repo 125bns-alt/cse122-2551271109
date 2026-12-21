@@ -73,6 +73,9 @@ Không cần cài package hoặc chạy lệnh build vì bài thực hành sử 
 - Nội dung công việc được đưa vào trang bằng `textContent` để tránh chèn HTML ngoài ý muốn.
 - Bài thực hành chạy trực tiếp trên trình duyệt, không cần cài đặt thư viện bên ngoài.
 
+## Preview giao diện
+![Demo](preview.png)
+
 ## Thông tin tác giả
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
