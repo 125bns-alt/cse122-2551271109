@@ -81,3 +81,6 @@ Bài thực hành là trang tĩnh HTML/CSS, không cần cài package hoặc ch�
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
 - Môn học: CSE122
+
+## 10. Preview
+![Demo](preview.png)
