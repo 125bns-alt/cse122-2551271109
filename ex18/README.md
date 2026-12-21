@@ -54,3 +54,6 @@ ex18/
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
 - Môn học: CSE122
+
+## Preview giao diện
+![Demo](preview.png)
