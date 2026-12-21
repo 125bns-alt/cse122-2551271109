@@ -19,7 +19,7 @@
   --vong-focus: #facc15;
 }
 
-/* Hỗ trợ dark mode: chỉ đổi nền body, giữ độ tương phản tốt */
+/* Hỗ trợ dark mode: thay đổi bảng màu bằng CSS variables */
 @media (prefers-color-scheme: dark) {
   :root {
     --nen-trang: #1f2937;
