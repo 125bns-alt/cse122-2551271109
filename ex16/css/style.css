@@ -7,6 +7,8 @@
   --chu-xong: #9ca3af;
   --nen-khung: #ffffff;
   --tim: #6d28d9;
+  --tim-hover: #5b21b6;
+  --tim-hoan-thanh: #6d28d9;
   --vien-dong: #ede9fe;
   --vien-input: #ddd6fe;
   --nen-input: #ffffff;
@@ -26,6 +28,9 @@
     --chu-phu: #a1a1aa;
     --chu-xong: #9ca3af;
     --nen-khung: #1c1730;
+    --tim: #7c3aed;
+    --tim-hover: #8b5cf6;
+    --tim-hoan-thanh: #8b5cf6;
     --vien-dong: #2e2750;
     --vien-input: #4c3f7a;
     --nen-input: #130f24;
@@ -79,7 +84,7 @@ input {
 /* ===== Thanh tiêu đề ===== */
 header {
   padding: 18px 24px;
-  background: #6d28d9;
+  background: var(--tim);
   color: #ffffff;
 }
 
@@ -121,7 +126,7 @@ header p {
   padding: 0 22px;
   border: 0;
   border-radius: 10px;
-  background: #6d28d9;
+  background: var(--tim);
   color: #ffffff;
   font-weight: 600;
   cursor: pointer;
@@ -129,7 +134,7 @@ header p {
 }
 
 .nut-them:hover {
-  filter: brightness(1.15);
+  background: var(--tim-hover);
 }
 
 /* ===== Danh sách công việc ===== */
@@ -166,7 +171,7 @@ header p {
 
 /* Trạng thái hoàn thành */
 li.done .o-kiem {
-  background: #6d28d9;
+  background: var(--tim-hoan-thanh);
   border-color: var(--vien-o-kiem-xong);
 }
 
