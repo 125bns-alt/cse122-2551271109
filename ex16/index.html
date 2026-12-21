@@ -6,6 +6,7 @@
   <meta name="color-scheme" content="light dark">
   <title>Danh sách việc cần làm</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
   <main>
@@ -16,20 +17,19 @@
       </header>
 
       <form class="thanh-nhap" autocomplete="off" aria-label="Thêm công việc mới">
-        <input type="text" name="viec-moi" maxlength="200"
+        <input type="text" name="viec-moi" maxlength="200" required
                placeholder="Nhập tên công việc…" aria-label="Tên công việc mới">
         <button type="submit" class="nut-them">Thêm</button>
       </form>
 
       <section class="khu-danh-sach" aria-label="Danh sách công việc">
-        <ul class="danh-sach"></ul>
-        <p class="trong" hidden>Chưa có việc nào. Nhập tên việc ở trên rồi bấm Thêm.</p>
+        <ul class="danh-sach" aria-label="Các công việc"></ul>
+        <p class="trong" hidden role="status" aria-live="polite">Chưa có việc nào. Nhập tên việc ở trên rồi bấm Thêm.</p>
 
         <footer class="chan-trang" role="status" aria-live="polite"></footer>
       </section>
     </article>
   </main>
 
-  <script src="js/script.js"></script>
 </body>
 </html>
