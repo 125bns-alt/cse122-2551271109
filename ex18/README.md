@@ -36,12 +36,37 @@ ex18/
 - `images/Diendien.jpg`: ảnh minh họa bông điên điển.
 
 ## 6. Cách chạy
-1. Tải hoặc clone repository về máy.
-2. Mở thư mục `ex18` bằng Visual Studio Code.
-3. Mở `index.html` trực tiếp trên trình duyệt hoặc sử dụng Live Server.
-4. Giữ nguyên thư mục `css` và `images` để trình duyệt tải được CSS và ảnh.
 
-## 7. Checklist kiểm tra
+### Cách 1: Mở trực tiếp bằng trình duyệt
+1. Tải hoặc clone repository về máy.
+2. Mở thư mục `ex18`.
+3. Mở tệp `index.html` bằng Chrome, Edge, Firefox hoặc trình duyệt hiện đại khác.
+
+### Cách 2: Dùng Visual Studio Code và Live Server
+1. Mở thư mục `ex18` trong Visual Studio Code.
+2. Cài tiện ích **Live Server** nếu máy chưa có.
+3. Nhấp chuột phải vào `index.html`, chọn **Open with Live Server**.
+
+### Cách 3: Chạy máy chủ local bằng Python
+Mở Terminal tại thư mục `ex18` và chạy:
+
+```bash
+python -m http.server 8000
+```
+
+Sau đó truy cập `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` trong Terminal để dừng máy chủ.
+
+Bài thực hành là trang tĩnh HTML/CSS, không cần cài package hoặc chạy lệnh build. Giữ nguyên cấu trúc thư mục và tên ảnh `images/Diendien.jpg` (đúng chữ hoa/chữ thường) để ảnh hiển thị chính xác.
+
+## 7. Ghi chú kỹ thuật
+- Ảnh minh họa có khai báo `width` và `height` trong HTML để trình duyệt giữ chỗ hiển thị, hạn chế layout shift.
+- Ảnh được nạp với `loading="eager"`, `fetchpriority="high"` và `decoding="async"` vì nằm ở phần nội dung đầu trang.
+- Bố cục Grid dùng `minmax(0, ...)` để cột có thể co lại, hạn chế tràn ngang khi nội dung dài.
+- Chiều rộng nội dung và khoảng cách chính được quản lý bằng CSS Variables để dễ bảo trì.
+- Dark mode tự động theo thiết lập giao diện của hệ điều hành thông qua `prefers-color-scheme`.
+- Bài không có JavaScript nên không cần `script.js`, thuộc tính `defer` hoặc `package.json`.
+
+## 8. Checklist kiểm tra
 - [ ] Tiêu đề chính và tiêu đề phụ hiển thị đúng màu, cỡ chữ và kiểu chữ.
 - [ ] Phần bài viết có bố cục hai cột tỉ lệ 2fr : 1fr và gap 24px trên màn hình lớn.
 - [ ] Chỉ chữ cái đầu của đoạn văn thứ nhất được tạo Drop Cap.
@@ -50,10 +75,10 @@ ex18/
 - [ ] Danh sách có đủ 7 đặc sản và được chia thành hai cột trên màn hình lớn.
 - [ ] Bố cục hiển thị hợp lý trên màn hình điện thoại.
 
-## 8. Thông tin sinh viên
+## 9. Thông tin sinh viên
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
 - Môn học: CSE122
 
-## 9. Preview giao diện
+## 10. Preview giao diện
 ![Demo](preview.png)
