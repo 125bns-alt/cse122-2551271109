@@ -64,6 +64,9 @@ Không cần cài package hoặc chạy lệnh build vì bài thực hành sử 
 - JavaScript được nạp bằng thuộc tính `defer`, bảo đảm HTML được phân tích trước khi mã xử lý chạy.
 - Các phần tử DOM chính được truy vấn một lần và lưu vào biến để tái sử dụng.
 - JavaScript được viết theo hướng không sử dụng `eval()`; biểu thức được phân tích và tính toán bằng các hàm riêng.
+- Các phép tính sử dụng dấu chấm (`.`) làm dấu phân cách phần thập phân.
+- Đây là bài thực hành phía trình duyệt, không cần cài đặt thư viện bên ngoài hoặc công cụ build.
+
 
 ## Preview giao diện
 ![Demo](preview.png)
@@ -72,10 +75,4 @@ Không cần cài package hoặc chạy lệnh build vì bài thực hành sử 
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
 - Lớp: CSE122
-- Các phép tính sử dụng dấu chấm (`.`) làm dấu phân cách phần thập phân.
-- Đây là bài thực hành phía trình duyệt, không cần cài đặt thư viện bên ngoài hoặc công cụ build.
 
-## Thông tin tác giả
-- Họ và tên: Lê Châu An
-- Mã sinh viên: 2551271109
-- Môn học: CSE122
