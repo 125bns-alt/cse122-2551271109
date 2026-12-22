@@ -44,8 +44,6 @@ cse122-2551271109/
     ├── index.html
     ├── css/
     │   └── style.css
-    ├── js/
-    │   └── script.js
     └── images/
         └── hoahong.gif
 ```
