@@ -14,7 +14,7 @@
     { id: 3, ten: 'Quay video OBS nộp bài', done: false }
   ];
 
-  // Đọc dữ liệu đã lưu; nếu chưa có hoặc dữ liệu lỗi thì dùng danh sách mẫu.
+  
   function docDanhSach() {
     try {
       const duLieu = localStorage.getItem(khoaLuu);
@@ -44,7 +44,7 @@
     try {
       localStorage.setItem(khoaLuu, JSON.stringify(danhSach));
     } catch (loi) {
-      // Ứng dụng vẫn hoạt động trong phiên hiện tại nếu trình duyệt chặn lưu trữ.
+     
       console.warn('Không thể lưu danh sách công việc vào trình duyệt.', loi);
     }
   }
