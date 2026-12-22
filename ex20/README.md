@@ -11,6 +11,8 @@ ex20/
 ├── index.html
 ├── css/
 │   └── style.css
+├── js/
+│   └── script.js
 └── images/
     └── hoahong.gif
 ```
@@ -31,7 +33,7 @@ ex20/
 - **CSS Mask:** `mask-image` với radial gradient để làm mờ dần phần rìa ảnh.
 - **Gradient Text:** `linear-gradient`, `background-clip: text` và `-webkit-text-fill-color`.
 - **CSS Custom Properties:** dùng biến CSS để cấu hình từng hiệu ứng.
-- **JavaScript DOM:** Event Delegation để xử lý sự kiện cho 13 nút; cập nhật class `active`, `aria-pressed` và trạng thái hiệu ứng.
+- **JavaScript DOM:** mã xử lý được tách trong `js/script.js`, nạp bằng `defer`; Event Delegation xử lý sự kiện cho 13 nút và cập nhật class `active`, `aria-pressed` cùng trạng thái hiệu ứng.
 - **Accessibility:** nhóm nút có `role="group"`, nút có trạng thái `aria-pressed`, trạng thái thông báo dùng `aria-live`, có focus-visible.
 - **Responsive Design:** điều chỉnh khoảng cách và kích thước trên màn hình nhỏ.
 - **Reduced Motion:** tắt animation sóng và transition khi hệ thống yêu cầu giảm chuyển động.
