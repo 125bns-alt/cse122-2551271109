@@ -3,10 +3,59 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Exercise 21</title>
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Cổng thông tin Hệ thống bài tập Lập trình Web, bố cục 4 vùng bằng CSS Grid Areas.">
+  <title>Hệ thống bài tập Lập trình Web</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Nội dung bài ex21 sẽ được bổ sung tại đây. -->
+  <a class="bo-qua" href="#noi-dung-chinh">Bỏ qua menu, đến nội dung chính</a>
+
+  <div class="cong-thong-tin">
+    <!-- Vùng 1: banner -->
+    <header class="banner">
+      <img class="logo" src="images/LogoTT.gif" alt="Logo" width="64" height="64">
+      <h1>Hệ thống bài tập Lập trình Web</h1>
+    </header>
+
+    <!-- Vùng 2: menu -->
+    <nav class="menu" aria-label="Menu chính">
+      <ul>
+        <li><a href="#">Ngôn ngữ HTML</a></li>
+        <li><a href="#">Ngôn ngữ JavaScript</a></li>
+        <li><a href="#">Các đối tượng trong JavaScript</a></li>
+        <li><a href="#">CSS và bố cục hiện đại</a></li>
+      </ul>
+    </nav>
+
+    <!-- Vùng 3: nội dung chính -->
+    <main class="main" id="noi-dung-chinh" tabindex="-1">
+      <h2>Bài tập HTML cơ bản</h2>
+
+      <nav aria-label="Các bài tập HTML cơ bản">
+        <ul class="thanh-bai">
+          <li><a href="#">Đảo chuỗi</a></li>
+          <li><a href="#">Phân tích chuỗi</a></li>
+          <li><a href="#">Tìm và thay thế</a></li>
+        </ul>
+      </nav>
+
+      <article class="khung-bai">
+        <p>Thiết kế trang web có nội dung như sau:</p>
+        <p class="giua">Trung Tâm Tin học – ĐH KHTN<br>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+      </article>
+    </main>
+
+    <!-- Vùng 4: quảng cáo -->
+    <aside class="qc" aria-label="Quảng cáo">
+      <img src="images/Qcao01.gif" alt="Quảng cáo 1" width="160" height="200">
+      <img src="images/Qcao02.gif" alt="Quảng cáo 2" width="160" height="200">
+    </aside>
+  </div>
+
+  <footer class="chan-trang">
+    <p>Tác giả: Họ và tên sinh viên – Mã sinh viên</p>
+    <p>Môn học: Lập trình Web (CSE122) · Bài 21 · Năm thực hiện: 2026</p>
+  </footer>
 </body>
 </html>
