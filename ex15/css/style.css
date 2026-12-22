@@ -1,4 +1,4 @@
-/* ===== Thiết lập chung ===== */
+
 *,
 *::before,
 *::after {
@@ -19,7 +19,7 @@
   --vong-focus: #facc15;
 }
 
-/* Hỗ trợ dark mode: thay đổi bảng màu bằng CSS variables */
+
 @media (prefers-color-scheme: dark) {
   :root {
     --nen-trang: #1f2937;
@@ -55,7 +55,7 @@ body {
   white-space: nowrap;
 }
 
-/* ===== Vỏ máy tính ===== */
+
 .may-tinh {
   width: 320px;
   max-width: 100%;
@@ -65,7 +65,7 @@ body {
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
 }
 
-/* ===== Màn hình hiển thị ===== */
+
 .man-hinh {
   margin-bottom: 16px;
   padding: 12px 16px;
