@@ -1,4 +1,4 @@
-/* ===== Biến CSS: màu sắc và bo góc dùng chung ===== */
+
 :root {
   color-scheme: light dark;
   --mau-chinh: #E65100;
@@ -14,7 +14,7 @@
   --khoang-chan-trang: 24px;
 }
 
-/* ===== Dark mode: đổi nền, sáng hơn màu cam/xanh để giữ độ tương phản ===== */
+
 @media (prefers-color-scheme: dark) {
   :root {
     --mau-chinh: #ff8a50;
