@@ -1,4 +1,4 @@
-/* ===== Biến CSS: màu sắc, bo góc, bóng đổ dùng chung ===== */
+
 :root {
   color-scheme: light dark;
   --mau-vang: #C9A227;
@@ -15,7 +15,7 @@
   --bong-chu: 2px 2px 0 rgba(0, 0, 0, 0.12), 4px 6px 12px rgba(0, 0, 0, 0.25);
 }
 
-/* ===== Dark mode: đổi nền, giữ độ tương phản cho chữ và từ khóa ===== */
+
 @media (prefers-color-scheme: dark) {
   :root {
     --mau-do: #ff8a80;
