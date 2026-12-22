@@ -3,12 +3,93 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Exercise 20</title>
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Phòng thí nghiệm hiệu ứng ảnh với CSS3 filter, transform và SVG filter.">
+  <title>Phòng thí nghiệm hiệu ứng ảnh</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng (Wave) -->
+  <svg class="svg-an" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="song" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="turbulence" baseFrequency="0.01 0.04" numOctaves="2" result="nhieu">
+        <animate attributeName="baseFrequency" dur="6s" repeatCount="indefinite"
+                 values="0.01 0.04;0.02 0.06;0.01 0.04"></animate>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="14"
+                         xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+  </svg>
+
   <main>
-    <!-- Nội dung bài EX20 sẽ được bổ sung tại đây. -->
+    <h1 class="chi-doc-man-hinh">Phòng thí nghiệm hiệu ứng ảnh với CSS3 và SVG Filter</h1>
+
+    <figure class="khung-anh">
+      <img class="anh-hieu-ung" src="images/hoahong.gif" alt="Hoa hồng"
+           width="400" height="400" data-hieu-ung="gray">
+      <figcaption class="chu-nghe-thuat">Special For You</figcaption>
+    </figure>
+
+    <div class="thanh-nut" role="group" aria-label="Chọn hiệu ứng cho ảnh">
+      <button type="button" class="nut active" data-hieu-ung="gray" aria-pressed="true">Gray</button>
+      <button type="button" class="nut" data-hieu-ung="xray" aria-pressed="false">Xray</button>
+      <button type="button" class="nut" data-hieu-ung="invert" aria-pressed="false">Invert</button>
+      <button type="button" class="nut" data-hieu-ung="fliph" aria-pressed="false">FlipH</button>
+      <button type="button" class="nut" data-hieu-ung="flipv" aria-pressed="false">FlipV</button>
+      <button type="button" class="nut" data-hieu-ung="glow" aria-pressed="false">Glow</button>
+      <button type="button" class="nut" data-hieu-ung="shadow" aria-pressed="false">Shadow</button>
+      <button type="button" class="nut" data-hieu-ung="bold-shadow" aria-pressed="false">Bold Shadow</button>
+      <button type="button" class="nut" data-hieu-ung="dropshadow" aria-pressed="false">DropShadow</button>
+      <button type="button" class="nut" data-hieu-ung="blur" aria-pressed="false">Blur</button>
+      <button type="button" class="nut" data-hieu-ung="wave" aria-pressed="false">Wave</button>
+      <button type="button" class="nut" data-hieu-ung="mask" aria-pressed="false">Mask</button>
+      <button type="button" class="nut" data-hieu-ung="alpha" aria-pressed="false">Alpha</button>
+    </div>
+
+    <p class="chi-doc-man-hinh" role="status" aria-live="polite" id="trang-thai">Hiệu ứng đang dùng: Gray</p>
   </main>
+
+  <footer class="chan-trang">
+    <p>Tác giả: Họ và tên sinh viên: Lê Châu An – Mã sinh viên: 2551271109</p>
+    <p>Môn học: Lập trình Web (CSE122) · Bài 20 · Năm thực hiện: 2026</p>
+  </footer>
+
+  <script>
+    'use strict';
+
+    (function () {
+      // Cache các phần tử DOM một lần duy nhất
+      const anhEl = document.querySelector('.anh-hieu-ung');
+      const thanhNutEl = document.querySelector('.thanh-nut');
+      const trangThaiEl = document.getElementById('trang-thai');
+      const cacNut = Array.from(thanhNutEl.querySelectorAll('.nut'));
+
+      // Tôn trọng người dùng muốn giảm chuyển động: tắt hiệu ứng sóng tự chạy
+      const hoatHoaSongEl = document.querySelector('#song animate');
+      if (hoatHoaSongEl && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        hoatHoaSongEl.remove();
+      }
+
+      // Chọn một nút: sáng nút đó, bỏ sáng các nút còn lại, đổi hiệu ứng của ảnh
+      function chonHieuUng(nutChon) {
+        cacNut.forEach((nut) => {
+          const dangChon = nut === nutChon;
+          nut.classList.toggle('active', dangChon);
+          nut.setAttribute('aria-pressed', String(dangChon));
+        });
+        anhEl.dataset.hieuUng = nutChon.dataset.hieuUng;
+        trangThaiEl.textContent = 'Hiệu ứng đang dùng: ' + nutChon.textContent.trim();
+      }
+
+      // Một listener cho cả thanh nút (event delegation)
+      thanhNutEl.addEventListener('click', (e) => {
+        const nut = e.target.closest('.nut');
+        if (nut) chonHieuUng(nut);
+      });
+
+      // Mặc định: nút Gray (grayscale(1))
+      chonHieuUng(cacNut[0]);
+    })();
+  </script>
 </body>
 </html>
