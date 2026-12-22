@@ -40,13 +40,37 @@ ex20/
 - `images/hoahong.gif`: ảnh hoa hồng dùng để thử nghiệm các hiệu ứng.
 
 ## 6. Cách chạy
-1. Clone hoặc tải repository về máy.
-2. Mở thư mục `ex20` bằng Visual Studio Code.
-3. Mở `index.html` bằng trình duyệt hoặc chạy bằng Live Server.
-4. Nhấn lần lượt 13 nút để kiểm tra hiệu ứng.
-5. Nếu ảnh không hiển thị, kiểm tra tên file `hoahong.gif` và đường dẫn `images/hoahong.gif` (chú ý chữ hoa/thường).
 
-## 7. Checklist trước khi nộp
+### Cách 1: Mở trực tiếp bằng trình duyệt
+1. Clone hoặc tải repository về máy.
+2. Mở thư mục `ex20`.
+3. Mở tệp `index.html` bằng Chrome, Edge, Firefox hoặc trình duyệt hiện đại khác.
+
+### Cách 2: Dùng Visual Studio Code và Live Server
+1. Mở thư mục `ex20` trong Visual Studio Code.
+2. Cài tiện ích **Live Server** nếu máy chưa có.
+3. Nhấp chuột phải vào `index.html`, chọn **Open with Live Server**.
+
+### Cách 3: Chạy máy chủ local bằng Python
+Mở Terminal tại thư mục `ex20` và chạy:
+
+```bash
+python -m http.server 8000
+```
+
+Sau đó truy cập `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` trong Terminal để dừng máy chủ.
+
+Giữ nguyên cấu trúc `css/`, `js/` và `images/`, đặc biệt tên ảnh `images/hoahong.gif` (chú ý chữ hoa/chữ thường). Bài không cần cài thư viện ngoài hoặc chạy lệnh build.
+
+## 7. Ghi chú kỹ thuật
+- JavaScript được tách riêng trong `js/script.js` và nạp bằng thuộc tính `defer` để HTML được phân tích trước khi mã xử lý chạy.
+- Các phần tử DOM được truy vấn một lần và lưu vào biến; 13 nút dùng Event Delegation để xử lý sự kiện.
+- Ảnh chính có `width` và `height` để trình duyệt giữ chỗ hiển thị, cùng `decoding="async"` và `fetchpriority="high"` để ưu tiên ảnh đầu trang.
+- CSS Variables quản lý màu sắc, kích thước khung và khoảng cách; giao diện có breakpoint cho màn hình nhỏ.
+- Khi hệ điều hành bật chế độ giảm chuyển động, JavaScript loại bỏ animation SVG Wave và CSS tắt transition.
+- Không cần `package.json` vì bài chỉ dùng HTML, CSS, JavaScript thuần và SVG tích hợp.
+
+## 8. Checklist trước khi nộp
 - [ ] Ảnh GIF hiển thị và có thể phát animation.
 - [ ] Khung ảnh có nền `#1c2226`, bo góc 12px.
 - [ ] Chữ “Special For You” in nghiêng, có gradient vàng ánh kim.
@@ -56,7 +80,7 @@ ex20/
 - [ ] Wave sử dụng SVG filter có `id="song"`.
 - [ ] Các hiệu ứng chuyển đổi mượt, không tràn bố cục trên màn hình nhỏ.
 
-## 8. Thông tin sinh viên
+## 9. Thông tin sinh viên
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
 - Môn học: CSE122
