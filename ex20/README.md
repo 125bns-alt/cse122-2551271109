@@ -11,8 +11,6 @@ ex20/
 ├── index.html
 ├── css/
 │   └── style.css
-├── js/
-│   └── script.js
 └── images/
     └── hoahong.gif
 ```
@@ -33,7 +31,7 @@ ex20/
 - **CSS Mask:** `mask-image` với radial gradient để làm mờ dần phần rìa ảnh.
 - **Gradient Text:** `linear-gradient`, `background-clip: text` và `-webkit-text-fill-color`.
 - **CSS Custom Properties:** dùng biến CSS để cấu hình từng hiệu ứng.
-- **JavaScript DOM:** mã xử lý được tách trong `js/script.js`, nạp bằng `defer`; Event Delegation xử lý sự kiện cho 13 nút và cập nhật class `active`, `aria-pressed` cùng trạng thái hiệu ứng.
+- **JavaScript DOM:** mã xử lý được đặt trong thẻ `<script>` ở cuối `index.html`; Event Delegation xử lý sự kiện cho 13 nút và cập nhật class `active`, `aria-pressed` cùng trạng thái hiệu ứng.
 - **Accessibility:** nhóm nút có `role="group"`, nút có trạng thái `aria-pressed`, trạng thái thông báo dùng `aria-live`, có focus-visible.
 - **Responsive Design:** điều chỉnh khoảng cách và kích thước trên màn hình nhỏ.
 - **Reduced Motion:** tắt animation sóng và transition khi hệ thống yêu cầu giảm chuyển động.
@@ -62,15 +60,15 @@ python -m http.server 8000
 
 Sau đó truy cập `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` trong Terminal để dừng máy chủ.
 
-Giữ nguyên cấu trúc `css/`, `js/` và `images/`, đặc biệt tên ảnh `images/hoahong.gif` (chú ý chữ hoa/chữ thường). Bài không cần cài thư viện ngoài hoặc chạy lệnh build.
+Giữ nguyên cấu trúc `css/` và `images/`, đặc biệt tên ảnh `images/hoahong.gif` (chú ý chữ hoa/chữ thường). Bài không cần cài thư viện ngoài hoặc chạy lệnh build.
 
 ## 7. Ghi chú kỹ thuật
-- JavaScript được tách riêng trong `js/script.js` và nạp bằng thuộc tính `defer` để HTML được phân tích trước khi mã xử lý chạy.
+- JavaScript được đặt trong thẻ `<script>` ở cuối `index.html`, ngay trước `</body>`, để các phần tử HTML đã được tạo trước khi mã xử lý chạy.
 - Các phần tử DOM được truy vấn một lần và lưu vào biến; 13 nút dùng Event Delegation để xử lý sự kiện.
 - Ảnh chính có `width` và `height` để trình duyệt giữ chỗ hiển thị, cùng `decoding="async"` và `fetchpriority="high"` để ưu tiên ảnh đầu trang.
 - CSS Variables quản lý màu sắc, kích thước khung và khoảng cách; giao diện có breakpoint cho màn hình nhỏ.
 - Khi hệ điều hành bật chế độ giảm chuyển động, JavaScript loại bỏ animation SVG Wave và CSS tắt transition.
-- Không cần `package.json` vì bài chỉ dùng HTML, CSS, JavaScript thuần và SVG tích hợp.
+- Không cần thư mục `js/` riêng hoặc `package.json` vì đề yêu cầu JavaScript nằm trong `index.html`; bài chỉ dùng HTML, CSS, JavaScript thuần và SVG tích hợp.
 
 ## 8. Checklist trước khi nộp
 - [ ] Ảnh GIF hiển thị và có thể phát animation.
