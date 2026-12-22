@@ -4,10 +4,10 @@
   const formEl = document.querySelector('.the-dk');
   const tbChungEl = formEl.querySelector('.tb-chung');
 
-  // Email chuẩn: có @, tên miền gồm các nhãn cách nhau bởi dấu chấm, đuôi >= 2 chữ cái
+  
   const REGEX_EMAIL = /^[^\s@]+@([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/i;
 
-  /* ---------- Các hàm kiểm tra: trả về '' nếu hợp lệ, ngược lại trả về lý do lỗi ---------- */
+ 
   function kiemTraHoTen(giaTri) {
     const ten = giaTri.trim();
     if (!ten) return 'Họ và tên không được để trống';
@@ -46,7 +46,7 @@
     xacNhan: { input: document.getElementById('xac-nhan'), tb: document.getElementById('tb-xac-nhan'), kiemTra: kiemTraXacNhan }
   };
 
-  /* ---------- Hiển thị phản hồi trực quan ---------- */
+ 
   function taoThongBao(phanTu, hopLe, noiDung) {
     const bieuTuong = document.createElement('span');
     bieuTuong.setAttribute('aria-hidden', 'true');
@@ -54,7 +54,7 @@
     phanTu.replaceChildren(bieuTuong, document.createTextNode(' ' + noiDung));
   }
 
-  // Kiểm tra một trường, cập nhật viền, nền, thông báo và aria-invalid
+  
   function kiemTraTruong(f) {
     const lyDo = f.kiemTra(f.input.value);
     const hopLe = lyDo === '';
