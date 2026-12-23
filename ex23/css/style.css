@@ -1,1 +1,165 @@
-/* CSS styles for Exercise 23 */
+/* ===== Biến CSS: màu sắc, bo góc, bóng đổ dùng chung ===== */
+:root {
+  color-scheme: light dark;
+  --nen: #f8fafc;
+  --chu: #0f172a;
+  --mau-phu: #64748b;
+  --vien: #e2e8f0;
+  --ban-kinh: 12px;
+  --bong: 0 8px 22px rgba(15, 23, 42, 0.18);
+  --chieu-cao-anh: 180px;
+}
+
+/* ===== Dark mode: đổi nền và chữ, lớp phủ ảnh vốn đã tối nên giữ nguyên ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen: #0b1220;
+    --chu: #e2e8f0;
+    --mau-phu: #94a3b8;
+    --vien: #1e293b;
+    --bong: 0 8px 22px rgba(0, 0, 0, 0.6);
+  }
+}
+
+/* ===== Thiết lập chung ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--nen);
+  color: var(--chu);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 28px 24px 16px;
+}
+
+/* ===== Tiêu đề trang ===== */
+.tieu-de-trang {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.tieu-de-trang h1 {
+  margin: 0 0 4px;
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.tieu-de-trang p {
+  margin: 0;
+  color: var(--mau-phu);
+  font-size: 14px;
+}
+
+/* ===== Lưới ảnh 3 cột ===== */
+.luoi {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ===== Ô ảnh: bo góc, đổ bóng mềm, cắt tràn bằng overflow: hidden ===== */
+.o-anh {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  isolation: isolate; /* tránh lỗi bo góc khi phóng to ảnh trên Safari */
+  border-radius: var(--ban-kinh);
+  box-shadow: var(--bong);
+}
+
+.o-anh img {
+  display: block;
+  width: 100%;
+  height: var(--chieu-cao-anh);
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+/* Phóng to ảnh mượt khi rê chuột */
+.o-anh:hover img {
+  transform: scale(1.12);
+}
+
+/* ===== Lớp phủ tên địa danh: nằm đáy ảnh, nền chuyển sắc từ trong suốt sang tối ===== */
+.lop-phu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 32px 14px 10px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Chân trang: thông tin tác giả ===== */
+.chan-trang {
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 16px 24px 28px;
+  border-top: 1px solid var(--vien);
+  color: var(--mau-phu);
+  font-size: 0.9rem;
+}
+
+.chan-trang p {
+  margin: 0 0 4px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .luoi {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 20px 16px 12px;
+  }
+
+  .tieu-de-trang h1 {
+    font-size: 24px;
+  }
+
+  .luoi {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .chan-trang {
+    padding: 16px 16px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .o-anh img {
+    transition: none;
+  }
+
+  .o-anh:hover img {
+    transform: none;
+  }
+}
