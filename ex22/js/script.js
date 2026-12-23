@@ -45,7 +45,14 @@
   });
 
   // Người dùng chưa tự chọn thì đi theo thay đổi của hệ điều hành
-  heThongToi.addEventListener('change', (e) => {
+  // Hỗ trợ cả trình duyệt mới (addEventListener) và trình duyệt cũ (addListener)
+  function capNhatTheoHeThong(e) {
     if (!docLuaChon()) apDungGiaoDien(e.matches);
-  });
+  }
+
+  if (typeof heThongToi.addEventListener === 'function') {
+    heThongToi.addEventListener('change', capNhatTheoHeThong);
+  } else if (typeof heThongToi.addListener === 'function') {
+    heThongToi.addListener(capNhatTheoHeThong);
+  }
 })();
