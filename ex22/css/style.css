@@ -7,6 +7,9 @@
   --nhan: #2563eb;
   --mau-phu: #64748b;
   --ban-kinh: 12px;
+  --rong-toi-da: 860px;
+  --padding-trang: 32px;
+  --khoang-the: 16px;
   color-scheme: light;
 }
 
@@ -51,9 +54,9 @@ body,
 .trang {
   flex: 1;
   width: 100%;
-  max-width: 860px;
+  max-width: var(--rong-toi-da);
   margin: 0 auto;
-  padding: 24px 32px;
+  padding: 24px var(--padding-trang);
 }
 
 /* ===== Thanh đầu trang ===== */
@@ -112,7 +115,7 @@ body.toi .cham-tron {
 
 /* ===== Thẻ nội dung ===== */
 .the {
-  margin-bottom: 16px;
+  margin-bottom: var(--khoang-the);
   padding: 16px 20px;
   background: var(--the);
   border: 1px solid var(--vien);
@@ -143,10 +146,11 @@ code {
 
 /* ===== Chân trang: thông tin tác giả ===== */
 .chan-trang {
-  padding: 16px 32px 24px;
+  padding: 16px var(--padding-trang) 24px;
   border-top: 1px solid var(--vien);
   color: var(--mau-phu);
   font-size: 0.9rem;
+  overflow-wrap: anywhere;
 }
 
 .chan-trang p {
@@ -154,6 +158,18 @@ code {
 }
 
 /* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .trang {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .chan-trang {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
 @media (max-width: 480px) {
   .trang {
     padding: 16px;
