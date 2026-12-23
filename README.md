@@ -40,13 +40,23 @@ cse122-2551271109/
 ├── ex17/
 ├── ex18/
 ├── ex19/
-└── ex20/
+├── ex20/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── hoahong.gif
+└── ex21/
     ├── README.md
     ├── index.html
     ├── css/
     │   └── style.css
     └── images/
-        └── hoahong.gif
+        ├── LogoTT.gif
+        ├── Nen_banner.jpg
+        ├── Qcao01.gif
+        └── Qcao02.gif
 ```
 
 *Lưu ý: Cấu trúc con có thể khác nhau tùy yêu cầu từng bài. Hãy xem README trong thư mục tương ứng để biết chính xác các tệp và tài nguyên cần thiết.*
