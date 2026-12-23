@@ -1,1 +1,297 @@
-/* CSS styles for Exercise 21 */
+/* ===== Biến CSS: màu sắc và bo góc dùng chung ===== */
+:root {
+  color-scheme: light dark;
+  --do: #C62828;
+  --do-dam: #8E0000;
+  --nen: #ffffff;
+  --chu: #1f2933;
+  --mau-tieu-de: #C62828;
+  --nen-the: #ffffff;
+  --vien: #e0e0e0;
+  --nen-thanh: #FFE082;
+  --chu-thanh: #3b2f00;
+  --mau-phu: #5f6b76;
+  --vien-nhat: #e3e6ea;
+  --ban-kinh: 8px;
+}
+
+/* ===== Dark mode: đổi nền vùng nội dung, banner và menu vẫn giữ tông đỏ ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen: #17110f;
+    --chu: #f1e9e6;
+    --mau-tieu-de: #ff8a80;
+    --nen-the: #211a18;
+    --vien: #3d3330;
+    --nen-thanh: #4a3b0f;
+    --chu-thanh: #ffe082;
+    --mau-phu: #b8aaa5;
+    --vien-nhat: #3d3330;
+  }
+}
+
+/* ===== Thiết lập chung ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--nen);
+  color: var(--chu);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Liên kết "bỏ qua" chỉ hiện khi dùng bàn phím */
+.bo-qua {
+  position: absolute;
+  left: 8px;
+  top: -48px;
+  padding: 8px 12px;
+  background: #ffffff;
+  color: #8E0000;
+  font-weight: 700;
+  border-radius: var(--ban-kinh);
+  z-index: 10;
+}
+
+.bo-qua:focus {
+  top: 8px;
+}
+
+/* ===== Bố cục 4 vùng bằng CSS Grid Areas ===== */
+.cong-thong-tin {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 200px 1fr 180px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+}
+
+/* ----- Vùng 1: banner (kéo dài suốt 3 cột) ----- */
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 72px;
+  padding: 8px 24px;
+  background-color: var(--do);
+  background-image: url("../images/Nen_banner.jpg");
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+}
+
+.logo {
+  display: block;
+  width: auto;
+  height: 48px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* ----- Vùng 2: menu dọc bên trái (rộng 200px) ----- */
+.menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, var(--do), var(--do-dam));
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.menu a:focus-visible,
+.thanh-bai a:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: -3px;
+}
+
+/* ----- Vùng 3: nội dung chính ----- */
+.main {
+  grid-area: main;
+  min-width: 0;
+  padding: 20px 24px;
+}
+
+.main:focus {
+  outline: none;
+}
+
+.main h2 {
+  margin: 0 0 14px;
+  color: var(--mau-tieu-de);
+  font-size: 22px;
+}
+
+.thanh-bai {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 0 0 20px;
+  padding: 10px 18px;
+  list-style: none;
+  background: var(--nen-thanh);
+  border-radius: var(--ban-kinh);
+}
+
+.thanh-bai li {
+  list-style: disc inside;
+}
+
+.thanh-bai a {
+  color: var(--chu-thanh);
+  text-decoration: none;
+}
+
+.thanh-bai a:hover {
+  text-decoration: underline;
+}
+
+.khung-bai {
+  padding: 16px 20px;
+  background: var(--nen-the);
+  border: 1px solid var(--vien);
+  border-radius: var(--ban-kinh);
+}
+
+.khung-bai p {
+  margin: 0 0 12px;
+}
+
+.khung-bai .giua {
+  margin-bottom: 0;
+  text-align: center;
+}
+
+/* ----- Vùng 4: quảng cáo bên phải ----- */
+.qc {
+  grid-area: qc;
+  padding: 20px 12px;
+}
+
+.qc img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 12px;
+  border-radius: var(--ban-kinh);
+}
+
+/* ===== Chân trang: thông tin tác giả ===== */
+.chan-trang {
+  padding: 16px 24px 24px;
+  border-top: 1px solid var(--vien-nhat);
+  color: var(--mau-phu);
+  font-size: 0.9rem;
+}
+
+.chan-trang p {
+  margin: 0 0 4px;
+}
+
+/* ===== Responsive: máy tính bảng và điện thoại gộp về 1 cột ===== */
+@media (max-width: 768px) {
+  .cong-thong-tin {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .menu ul {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .menu li {
+    flex: 1 1 50%;
+  }
+
+  .menu a {
+    height: 100%;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .qc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .qc img {
+    width: 160px;
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner {
+    gap: 12px;
+    min-height: 64px;
+    padding: 8px 16px;
+  }
+
+  .logo {
+    height: 40px;
+  }
+
+  .banner h1 {
+    font-size: 18px;
+  }
+
+  .menu li {
+    flex-basis: 100%;
+  }
+
+  .main {
+    padding: 16px;
+  }
+
+  .main h2 {
+    font-size: 20px;
+  }
+
+  .thanh-bai {
+    padding: 10px 14px;
+  }
+
+  .chan-trang {
+    padding: 16px 16px 24px;
+  }
+}
