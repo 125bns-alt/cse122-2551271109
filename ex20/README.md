@@ -71,14 +71,14 @@ Giữ nguyên cấu trúc `css/` và `images/`, đặc biệt tên ảnh `images
 - Không cần thư mục `js/` riêng hoặc `package.json` vì đề yêu cầu JavaScript nằm trong `index.html`; bài chỉ dùng HTML, CSS, JavaScript thuần và SVG tích hợp.
 
 ## 8. Checklist trước khi nộp
-- [ ] Ảnh GIF hiển thị và có thể phát animation.
-- [ ] Khung ảnh có nền `#1c2226`, bo góc 12px.
-- [ ] Chữ “Special For You” in nghiêng, có gradient vàng ánh kim.
-- [ ] Có đủ 13 nút hiệu ứng, đúng tên.
-- [ ] Gray được chọn mặc định và ảnh ban đầu dùng grayscale.
-- [ ] Khi chọn nút, nút đó chuyển nền xanh và hiệu ứng ảnh thay đổi.
-- [ ] Wave sử dụng SVG filter có `id="song"`.
-- [ ] Các hiệu ứng chuyển đổi mượt, không tràn bố cục trên màn hình nhỏ.
+- [v] Ảnh GIF hiển thị và có thể phát animation.
+- [v] Khung ảnh có nền `#1c2226`, bo góc 12px.
+- [v] Chữ “Special For You” in nghiêng, có gradient vàng ánh kim.
+- [v] Có đủ 13 nút hiệu ứng, đúng tên.
+- [v] Gray được chọn mặc định và ảnh ban đầu dùng grayscale.
+- [v] Khi chọn nút, nút đó chuyển nền xanh và hiệu ứng ảnh thay đổi.
+- [v] Wave sử dụng SVG filter có `id="song"`.
+- [v] Các hiệu ứng chuyển đổi mượt, không tràn bố cục trên màn hình nhỏ.
 
 ## 9. Thông tin sinh viên
 - Họ và tên: Lê Châu An
