@@ -28,6 +28,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 20 | **Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter** – 13 hiệu ứng ảnh, CSS Transform và SVG Wave | [ex20](./ex20/) · [README](./ex20/README.md) |
 | 21 | **Hệ thống bài tập Lập trình Web** – bố cục 4 vùng bằng CSS Grid Areas, menu điều hướng và khu vực quảng cáo | [ex21](./ex21/) · [README](./ex21/README.md) |
 | 22 | **Chuyển đổi giao diện Sáng / Tối** – CSS Variables, JavaScript, localStorage và tự nhận diện giao diện hệ điều hành | [ex22](./ex22/) · [README](./ex22/README.md) |
+| 23 | **Thư viện ảnh danh thắng Việt Nam** – CSS Grid, hiệu ứng Hover Zoom, lớp phủ chú thích và Responsive | [ex23](./ex23/) · [README](./ex23/README.md) |
 
 ## Cấu trúc repository
 
@@ -58,13 +59,25 @@ cse122-2551271109/
 │       ├── Nen_banner.jpg
 │       ├── Qcao01.gif
 │       └── Qcao02.gif
-└── ex22/
+├── ex22/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+└── ex23/
     ├── README.md
     ├── index.html
     ├── css/
     │   └── style.css
-    └── js/
-        └── script.js
+    └── images/
+        ├── 1-vinh-ha-long.jpg
+        ├── 2-son-doong.jpg
+        ├── 3-ban-gioc.jpg
+        ├── 4-fansipan.jpg
+        ├── 5-song-cuu-long.jpg
+        └── 6-phong-nha.jpg
 ```
 
 *Lưu ý: Cấu trúc con có thể khác nhau tùy yêu cầu từng bài. Hãy xem README trong thư mục tương ứng để biết chính xác các tệp và tài nguyên cần thiết.*
