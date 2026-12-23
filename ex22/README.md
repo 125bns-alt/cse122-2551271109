@@ -32,7 +32,9 @@ ex22/
 - Cập nhật trạng thái nút gạt bằng `aria-checked` và thông báo chế độ bằng vùng `aria-live`.
 - Có kiểu hiển thị focus cho thao tác bàn phím.
 - Tôn trọng thiết lập `prefers-reduced-motion`.
-- Có điều chỉnh bố cục trên màn hình nhỏ.
+- Có điều chỉnh bố cục ở màn hình 768px và 480px.
+- Tệp JavaScript ngoài được nạp bằng `defer` để trình duyệt phân tích HTML trước khi thực thi script.
+- Có nhánh tương thích cho sự kiện thay đổi chế độ màu trên trình duyệt cũ.
 
 ## 5. Cách chạy
 
@@ -50,6 +52,8 @@ ex22/
 - [ ] Màu sắc chuyển đổi mượt.
 - [ ] Lựa chọn được giữ sau khi tải lại trang.
 - [ ] Giao diện sử dụng được trên điện thoại.
+- [ ] Thử thay đổi chế độ màu của hệ điều hành khi chưa lưu lựa chọn thủ công.
+- [ ] Thử bật tùy chọn giảm chuyển động của hệ điều hành.
 
 ## 7. Công nghệ sử dụng
 
