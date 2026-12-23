@@ -26,6 +26,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 18 | **Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột** – CSS Grid, Drop Cap và CSS Columns | [ex18](./ex18/) · [README](./ex18/README.md) |
 | 19 | **Trang địa danh “Mũi Né – Huyền bí và quyến rũ”** – CSS Grid, Text Shadow và khung viền nét đứt | [ex19](./ex19/) · [README](./ex19/README.md) |
 | 20 | **Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter** – 13 hiệu ứng ảnh, CSS Transform và SVG Wave | [ex20](./ex20/) · [README](./ex20/README.md) |
+| 21 | **Hệ thống bài tập Lập trình Web** – bố cục 4 vùng bằng CSS Grid Areas, menu điều hướng và khu vực quảng cáo | [ex21](./ex21/) · [README](./ex21/README.md) |
 
 ## Cấu trúc repository
 
