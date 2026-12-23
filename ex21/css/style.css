@@ -13,6 +13,10 @@
   --mau-phu: #5f6b76;
   --vien-nhat: #e3e6ea;
   --ban-kinh: 8px;
+  --rong-menu: 200px;
+  --rong-quang-cao: 180px;
+  --khoang-banner: 16px;
+  --padding-noi-dung: 24px;
 }
 
 /* ===== Dark mode: đổi nền vùng nội dung, banner và menu vẫn giữ tông đỏ ===== */
@@ -70,7 +74,7 @@ body {
 .cong-thong-tin {
   flex: 1;
   display: grid;
-  grid-template-columns: 200px 1fr 180px;
+  grid-template-columns: var(--rong-menu) minmax(0, 1fr) var(--rong-quang-cao);
   grid-template-rows: auto 1fr;
   grid-template-areas:
     "banner banner banner"
@@ -82,7 +86,7 @@ body {
   grid-area: banner;
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: var(--khoang-banner);
   min-height: 72px;
   padding: 8px 24px;
   background-color: var(--do);
@@ -142,7 +146,7 @@ body {
 .main {
   grid-area: main;
   min-width: 0;
-  padding: 20px 24px;
+  padding: 20px var(--padding-noi-dung);
 }
 
 .main:focus {
@@ -198,6 +202,7 @@ body {
 /* ----- Vùng 4: quảng cáo bên phải ----- */
 .qc {
   grid-area: qc;
+  min-width: 0;
   padding: 20px 12px;
 }
 
@@ -211,7 +216,7 @@ body {
 
 /* ===== Chân trang: thông tin tác giả ===== */
 .chan-trang {
-  padding: 16px 24px 24px;
+  padding: 16px var(--padding-noi-dung) 24px;
   border-top: 1px solid var(--vien-nhat);
   color: var(--mau-phu);
   font-size: 0.9rem;
@@ -283,6 +288,10 @@ body {
     padding: 16px;
   }
 
+  .khung-bai {
+    padding: 14px 16px;
+  }
+
   .main h2 {
     font-size: 20px;
   }
@@ -293,5 +302,6 @@ body {
 
   .chan-trang {
     padding: 16px 16px 24px;
+    overflow-wrap: anywhere;
   }
 }
