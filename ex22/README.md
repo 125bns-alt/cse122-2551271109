@@ -43,6 +43,15 @@ ex22/
 3. Bấm nút gạt ở góc phải thanh tiêu đề để đổi giữa Sáng và Tối.
 4. Tải lại trang để kiểm tra lựa chọn đã được ghi nhớ.
 
+### Cách chạy bằng Python
+Mở Terminal tại thư mục `ex22` và chạy:
+
+```bash
+python -m http.server 8000
+```
+
+Truy cập `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` để dừng máy chủ.
+
 ## 6. Checklist tự kiểm tra
 
 - [ ] Chế độ Sáng có đúng bảng màu đề bài.
