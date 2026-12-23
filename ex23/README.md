@@ -58,13 +58,13 @@ Truy cập `http://localhost:8000`. Nhấn `Ctrl + C` để dừng máy chủ.
 - Không cần JavaScript, `package.json` hoặc lệnh build.
 
 ## 6. Checklist trước khi nộp
-- [ ] Hiển thị đủ 6 ảnh và 6 chú thích đúng địa danh.
-- [ ] Ảnh phóng to mượt khi rê chuột trên máy tính.
-- [ ] Ảnh không bị méo, khung ảnh được bo góc và cắt phần tràn.
-- [ ] Bố cục hiển thị 3 cột, 2 cột và 1 cột theo kích thước màn hình.
-- [ ] Giao diện đọc rõ ở Light Mode và Dark Mode.
-- [ ] Thử thiết lập Reduce Motion của hệ điều hành.
-- [ ] Kiểm tra lại đường dẫn ảnh sau khi tải repository về máy.
+- [v ] Hiển thị đủ 6 ảnh và 6 chú thích đúng địa danh.
+- [v ] Ảnh phóng to mượt khi rê chuột trên máy tính.
+- [v ] Ảnh không bị méo, khung ảnh được bo góc và cắt phần tràn.
+- [v ] Bố cục hiển thị 3 cột, 2 cột và 1 cột theo kích thước màn hình.
+- [v] Giao diện đọc rõ ở Light Mode và Dark Mode.
+- [v ] Thử thiết lập Reduce Motion của hệ điều hành.
+- [ v] Kiểm tra lại đường dẫn ảnh sau khi tải repository về máy.
 
 ## 7. Thông tin sinh viên
 - Họ và tên: Lê Châu An
