@@ -8,6 +8,8 @@
   --ban-kinh: 12px;
   --bong: 0 8px 22px rgba(15, 23, 42, 0.18);
   --chieu-cao-anh: 180px;
+  --rong-toi-da: 960px;
+  --khoang-luoi: 16px;
 }
 
 /* ===== Dark mode: đổi nền và chữ, lớp phủ ảnh vốn đã tối nên giữ nguyên ===== */
@@ -42,7 +44,7 @@ body {
 main {
   flex: 1;
   width: 100%;
-  max-width: 960px;
+  max-width: var(--rong-toi-da);
   margin: 0 auto;
   padding: 28px 24px 16px;
 }
@@ -68,8 +70,8 @@ main {
 /* ===== Lưới ảnh 3 cột ===== */
 .luoi {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--khoang-luoi);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -94,9 +96,11 @@ main {
   transition: transform 0.4s ease;
 }
 
-/* Phóng to ảnh mượt khi rê chuột */
-.o-anh:hover img {
-  transform: scale(1.12);
+/* Chỉ bật hiệu ứng hover trên thiết bị thực sự có chuột/bàn rê */
+@media (hover: hover) and (pointer: fine) {
+  .o-anh:hover img {
+    transform: scale(1.12);
+  }
 }
 
 /* ===== Lớp phủ tên địa danh: nằm đáy ảnh, nền chuyển sắc từ trong suốt sang tối ===== */
@@ -115,13 +119,14 @@ main {
 
 /* ===== Chân trang: thông tin tác giả ===== */
 .chan-trang {
-  max-width: 960px;
+  max-width: var(--rong-toi-da);
   width: 100%;
   margin: 0 auto;
   padding: 16px 24px 28px;
   border-top: 1px solid var(--vien);
   color: var(--mau-phu);
   font-size: 0.9rem;
+  overflow-wrap: anywhere;
 }
 
 .chan-trang p {
@@ -131,7 +136,7 @@ main {
 /* ===== Responsive ===== */
 @media (max-width: 768px) {
   .luoi {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -145,7 +150,7 @@ main {
   }
 
   .luoi {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 14px;
   }
 
