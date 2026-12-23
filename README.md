@@ -48,16 +48,16 @@ cse122-2551271109/
 │   │   └── style.css
 │   └── images/
 │       └── hoahong.gif
-└── ex21/
-    ├── README.md
-    ├── index.html
-    ├── css/
-    │   └── style.css
-    └── images/
-        ├── LogoTT.gif
-        ├── Nen_banner.jpg
-        ├── Qcao01.gif
-        └── Qcao02.gif
+├── ex21/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── LogoTT.gif
+│       ├── Nen_banner.jpg
+│       ├── Qcao01.gif
+│       └── Qcao02.gif
 └── ex22/
     ├── README.md
     ├── index.html
