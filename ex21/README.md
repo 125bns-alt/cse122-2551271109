@@ -65,3 +65,6 @@ Truy cập `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` để
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
 - Môn học: CSE122 – Lập trình Web
+
+## 8.Demo
+![Demo](preview.png)
