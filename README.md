@@ -29,6 +29,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 21 | **Hệ thống bài tập Lập trình Web** – bố cục 4 vùng bằng CSS Grid Areas, menu điều hướng và khu vực quảng cáo | [ex21](./ex21/) · [README](./ex21/README.md) |
 | 22 | **Chuyển đổi giao diện Sáng / Tối** – CSS Variables, JavaScript, localStorage và tự nhận diện giao diện hệ điều hành | [ex22](./ex22/) · [README](./ex22/README.md) |
 | 23 | **Thư viện ảnh danh thắng Việt Nam** – CSS Grid, hiệu ứng Hover Zoom, lớp phủ chú thích và Responsive | [ex23](./ex23/) · [README](./ex23/README.md) |
+| 24 | **Bảng giá dịch vụ 3 gói (Pricing Table)** – CSS Grid 3 cột, thẻ Pro nổi bật bằng transform và box-shadow, Flexbox và Responsive | [ex24](./ex24/) · [README](./ex24/README.md) |
 
 ## Cấu trúc repository
 
@@ -78,6 +79,11 @@ cse122-2551271109/
         ├── 4-fansipan.jpg
         ├── 5-song-cuu-long.jpg
         └── 6-phong-nha.jpg
+└── ex24/
+    ├── README.md
+    ├── index.html
+    └── css/
+        └── style.css
 ```
 
 *Lưu ý: Cấu trúc con có thể khác nhau tùy yêu cầu từng bài. Hãy xem README trong thư mục tương ứng để biết chính xác các tệp và tài nguyên cần thiết.*
