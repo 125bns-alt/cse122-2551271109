@@ -14,7 +14,7 @@
   <header>
     <nav class="navbar lg:navbar-expand bg-primary" data-bs-theme="dark" aria-label="Điều hướng chính">
       <div class="container">
-        <a class="navbar-brand fw-bold" href="#">CSE.TLU Travel</a>
+        <a class="navbar-brand fw-bold" href="#trang-chu">CSE.TLU Travel</a>
 
         <button class="btn-icon navbar-toggler" type="button"
                 data-bs-toggle="drawer" data-bs-target="#menu"
@@ -29,9 +29,9 @@
           </div>
           <div class="drawer-body">
             <ul class="nav navbar-nav ms-auto">
-              <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Trang chủ</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Điểm đến</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Liên hệ</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="#trang-chu">Trang chủ</a></li>
+              <li class="nav-item"><a class="nav-link" href="#diem-den">Điểm đến</a></li>
+              <li class="nav-item"><a class="nav-link" href="#thong-tin">Liên hệ</a></li>
             </ul>
           </div>
         </dialog>
@@ -39,7 +39,7 @@
     </nav>
   </header>
 
-  <main class="container py-7">
+  <main class="container py-7" id="trang-chu">
     <!-- 2. Khối tiêu đề mở đầu (Hero Banner) -->
     <section class="hero p-7 mb-7 bg-white rounded-5 shadow-sm" aria-labelledby="tieu-de-hero">
       <h1 class="fs-3xl fw-bold" id="tieu-de-hero">Khám phá Việt Nam</h1>
@@ -47,10 +47,10 @@
     </section>
 
     <!-- 3. Danh sách 3 địa danh trên lưới 12 cột: màn hình >= 768px chia 3 cột (12/4), nhỏ hơn xếp chồng 1 cột -->
-    <section class="row g-7" aria-label="Các điểm đến nổi bật">
+    <section class="row g-7" id="diem-den" aria-label="Các điểm đến nổi bật">
       <div class="md:col-4">
         <article class="card h-100 shadow-sm">
-          <img src="images/1-vinh-ha-long.jpg" class="card-img-top" alt="Bãi cát và hàng dừa bên Vịnh Hạ Long" loading="lazy">
+          <img src="images/1-vinh-ha-long.jpg" class="card-img-top" alt="Bãi cát và hàng dừa bên Vịnh Hạ Long" loading="eager" fetchpriority="high" decoding="async">
           <div class="card-body">
             <h5 class="card-title">Vịnh Hạ Long</h5>
             <p class="card-text fg-3">Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi.</p>
@@ -61,7 +61,7 @@
 
       <div class="md:col-4">
         <article class="card h-100 shadow-sm">
-          <img src="images/3-thac-ban-gioc.jpg" class="card-img-top" alt="Thác Bản Giốc đổ xuống giữa núi rừng" loading="lazy">
+          <img src="images/3-thac-ban-gioc.jpg" class="card-img-top" alt="Thác Bản Giốc đổ xuống giữa núi rừng" loading="lazy" decoding="async">
           <div class="card-body">
             <h5 class="card-title">Thác Bản Giốc</h5>
             <p class="card-text fg-3">Thác nước hùng vĩ bậc nhất vùng biên giới phía Bắc.</p>
@@ -72,7 +72,7 @@
 
       <div class="md:col-4">
         <article class="card h-100 shadow-sm">
-          <img src="images/4-fansipan.jpg" class="card-img-top" alt="Biển mây trên đỉnh Fansipan" loading="lazy">
+          <img src="images/4-fansipan.jpg" class="card-img-top" alt="Biển mây trên đỉnh Fansipan" loading="lazy" decoding="async">
           <div class="card-body">
             <h5 class="card-title">Đỉnh Fansipan</h5>
             <p class="card-text fg-3">Nóc nhà Đông Dương giữa biển mây Tây Bắc.</p>
@@ -84,7 +84,7 @@
   </main>
 
   <!-- 4. Chân trang -->
-  <footer class="bg-black fg-white text-center py-5 mt-7">
+  <footer class="bg-black fg-white text-center py-5 mt-7" id="thong-tin">
     <p class="mb-0">© 2026 CSE.TLU - Bootstrap 6</p>
     <p class="mb-0"><small>Tác giả: Họ và tên sinh viên: Lê Châu An – Mã sinh viên: 2551271109 · Môn học: Lập trình Web (CSE122) · Bài 25</small></p>
   </footer>
