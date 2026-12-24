@@ -29,9 +29,9 @@
           </div>
           <div class="drawer-body">
             <ul class="nav navbar-nav ms-auto">
-              <li class="nav-item"><a class="nav-link active" aria-current="page" href="#trang-chu">Trang chủ</a></li>
-              <li class="nav-item"><a class="nav-link" href="#diem-den">Điểm đến</a></li>
-              <li class="nav-item"><a class="nav-link" href="#thong-tin">Liên hệ</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="#trang-chu" data-bs-dismiss="drawer">Trang chủ</a></li>
+              <li class="nav-item"><a class="nav-link" href="#diem-den" data-bs-dismiss="drawer">Điểm đến</a></li>
+              <li class="nav-item"><a class="nav-link" href="#thong-tin" data-bs-dismiss="drawer">Liên hệ</a></li>
             </ul>
           </div>
         </dialog>
@@ -54,7 +54,7 @@
           <div class="card-body">
             <h5 class="card-title">Vịnh Hạ Long</h5>
             <p class="card-text fg-3">Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi.</p>
-            <a href="#" class="btn-outline theme-primary btn-sm align-self-start" aria-label="Xem thêm về Vịnh Hạ Long">Xem thêm</a>
+            <a href="#chi-tiet-ha-long" class="btn-outline theme-primary btn-sm align-self-start" aria-label="Xem thêm về Vịnh Hạ Long">Xem thêm</a>
           </div>
         </article>
       </div>
@@ -65,7 +65,7 @@
           <div class="card-body">
             <h5 class="card-title">Thác Bản Giốc</h5>
             <p class="card-text fg-3">Thác nước hùng vĩ bậc nhất vùng biên giới phía Bắc.</p>
-            <a href="#" class="btn-outline theme-primary btn-sm align-self-start" aria-label="Xem thêm về Thác Bản Giốc">Xem thêm</a>
+            <a href="#chi-tiet-ban-gioc" class="btn-outline theme-primary btn-sm align-self-start" aria-label="Xem thêm về Thác Bản Giốc">Xem thêm</a>
           </div>
         </article>
       </div>
@@ -76,8 +76,30 @@
           <div class="card-body">
             <h5 class="card-title">Đỉnh Fansipan</h5>
             <p class="card-text fg-3">Nóc nhà Đông Dương giữa biển mây Tây Bắc.</p>
-            <a href="#" class="btn-outline theme-primary btn-sm align-self-start" aria-label="Xem thêm về Đỉnh Fansipan">Xem thêm</a>
+            <a href="#chi-tiet-fansipan" class="btn-outline theme-primary btn-sm align-self-start" aria-label="Xem thêm về Đỉnh Fansipan">Xem thêm</a>
           </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Nội dung chi tiết: các nút Xem thêm cuộn đến đúng địa danh -->
+    <section class="row g-4 mt-7" aria-label="Thông tin chi tiết các điểm đến">
+      <div class="md:col-4">
+        <article class="destination-detail h-100" id="chi-tiet-ha-long" tabindex="-1">
+          <h2 class="h5">Vịnh Hạ Long</h2>
+          <p class="mb-0">Vịnh Hạ Long nổi bật với hàng nghìn đảo đá vôi có hình dáng độc đáo giữa làn nước xanh. Đây là điểm đến tiêu biểu của du lịch biển và di sản thiên nhiên Việt Nam.</p>
+        </article>
+      </div>
+      <div class="md:col-4">
+        <article class="destination-detail h-100" id="chi-tiet-ban-gioc" tabindex="-1">
+          <h2 class="h5">Thác Bản Giốc</h2>
+          <p class="mb-0">Thác Bản Giốc nằm giữa khung cảnh núi rừng Cao Bằng, gây ấn tượng bởi nhiều tầng nước đổ xuống giữa thiên nhiên hùng vĩ. Đây là một trong những thắng cảnh nổi tiếng của vùng Đông Bắc.</p>
+        </article>
+      </div>
+      <div class="md:col-4">
+        <article class="destination-detail h-100" id="chi-tiet-fansipan" tabindex="-1">
+          <h2 class="h5">Đỉnh Fansipan</h2>
+          <p class="mb-0">Fansipan thuộc dãy Hoàng Liên Sơn, được biết đến là “nóc nhà Đông Dương”. Từ khu vực đỉnh núi, du khách có thể chiêm ngưỡng biển mây và phong cảnh núi rừng Tây Bắc.</p>
         </article>
       </div>
     </section>
