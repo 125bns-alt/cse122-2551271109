@@ -71,3 +71,8 @@ HTML5, CSS3 (Custom Properties, Transition, Media Queries) và JavaScript (DOM, 
 ## 8. Demo
 ![Demo](preview1.png)
 ![Demo](preview2.png)
+
+## 9. Tác giả
+- Họ và tên: Lê Châu An
+- Mã sinh viên: 2551271109
+- Môn học: CSE 122
