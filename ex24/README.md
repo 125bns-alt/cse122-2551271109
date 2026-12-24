@@ -57,14 +57,14 @@ Truy cập `http://localhost:8000`. Nhấn `Ctrl + C` để dừng máy chủ.
 
 ## 6. Checklist tự kiểm tra
 
-- [ ] Hiển thị đủ ba thẻ Starter, Pro và Team.
-- [ ] Màn hình rộng có ba cột; các nút nằm thẳng hàng ở đáy thẻ.
-- [ ] Gói Pro có viền tím, được làm nổi bật và có bóng đổ.
-- [ ] Nút có trạng thái hover và focus nhìn thấy rõ.
-- [ ] Ở màn hình tối đa 768px, các thẻ chuyển thành một cột.
-- [ ] Kiểm tra giao diện ở Light Mode và Dark Mode.
-- [ ] Thử bật Reduce Motion trong cài đặt hệ điều hành.
-- [ ] Không có lỗi đường dẫn CSS khi mở trang.
+- [v ] Hiển thị đủ ba thẻ Starter, Pro và Team.
+- [v] Màn hình rộng có ba cột; các nút nằm thẳng hàng ở đáy thẻ.
+- [v ] Gói Pro có viền tím, được làm nổi bật và có bóng đổ.
+- [v] Nút có trạng thái hover và focus nhìn thấy rõ.
+- [v ] Ở màn hình tối đa 768px, các thẻ chuyển thành một cột.
+- [v ] Kiểm tra giao diện ở Light Mode và Dark Mode.
+- [v ] Thử bật Reduce Motion trong cài đặt hệ điều hành.
+- [v ] Không có lỗi đường dẫn CSS khi mở trang.
 
 ## 7. Công nghệ sử dụng
 
