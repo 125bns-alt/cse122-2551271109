@@ -1,1 +1,37 @@
-/* CSS styles for Exercise 25 */
+/* Tuỳ chỉnh bổ sung cho Bootstrap 6.
+   File này nạp SAU bootstrap.min.css; Bootstrap 6 dùng cascade layers nên CSS
+   viết ngoài layer ở đây luôn được ưu tiên, không cần !important. */
+
+/* ===== Màu riêng cho khối Hero =====
+   Hero luôn nền trắng (class bg-white). Khi hệ điều hành bật chế độ tối,
+   Bootstrap 6 đổi màu chữ sang sáng, nên đặt lại chữ tối để giữ độ tương phản. */
+:root {
+  --hero-chu: #212529;
+  --hero-phu: #6c757d;
+}
+
+.hero {
+  color: var(--hero-chu);
+}
+
+.hero .fg-3 {
+  color: var(--hero-phu);
+}
+
+/* ===== Ảnh thẻ: cao bằng nhau, cắt vừa khung, giữ phần giữa của ảnh ===== */
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ===== Responsive: điện thoại ===== */
+@media (max-width: 480px) {
+  .hero {
+    padding: 1rem;
+  }
+
+  .card-img-top {
+    height: 160px;
+  }
+}
