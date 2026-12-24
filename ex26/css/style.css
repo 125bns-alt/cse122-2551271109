@@ -1,1 +1,25 @@
-/* CSS styles for Exercise 26 */
+/* Tuỳ chỉnh bổ sung cho Bootstrap 6.
+   File này nạp SAU bootstrap.min.css; Bootstrap 6 dùng cascade layers nên CSS
+   viết ngoài layer ở đây luôn được ưu tiên, không cần !important. */
+
+/* Thẻ biểu mẫu: rộng tối đa 720px, căn giữa nhờ mx-auto */
+.club-card {
+  max-width: 720px;
+}
+
+/* Tiêu đề dùng thẻ <h1> để đúng ngữ nghĩa: bỏ khoảng cách dưới mặc định của h1 */
+.club-card .card-header {
+  margin-bottom: 0;
+}
+
+/* Ô mục tiêu chỉ cho kéo giãn chiều dọc, tránh phá vỡ bố cục khi kéo ngang */
+.club-card textarea.form-control {
+  resize: vertical;
+}
+
+/* ===== Responsive: điện thoại ===== */
+@media (max-width: 480px) {
+  .club-card .card-body {
+    padding: 1rem;
+  }
+}
