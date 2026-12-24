@@ -8,6 +8,10 @@
 :root {
   --hero-chu: #212529;
   --hero-phu: #6c757d;
+  --anh-cao-desktop: 180px;
+  --anh-cao-mobile: 160px;
+  --khoang-the: 1rem;
+  --bong-hover: 0 0.75rem 1.75rem rgba(0, 0, 0, 0.14);
 }
 
 .hero {
@@ -20,18 +24,59 @@
 
 /* ===== Ảnh thẻ: cao bằng nhau, cắt vừa khung, giữ phần giữa của ảnh ===== */
 .card-img-top {
-  height: 180px;
+  height: var(--anh-cao-desktop);
   object-fit: cover;
   object-position: center;
 }
 
-/* ===== Responsive: điện thoại ===== */
+/* ===== Tương tác và khả năng truy cập ===== */
+.card {
+  min-width: 0;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.card a:focus-visible,
+.navbar a:focus-visible,
+.navbar button:focus-visible {
+  outline: 3px solid #ffc107;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--bong-hover) !important;
+  }
+}
+
+/* ===== Responsive: máy tính bảng và điện thoại ===== */
+@media (max-width: 768px) {
+  .hero {
+    margin-bottom: 1.5rem;
+  }
+}
+
 @media (max-width: 480px) {
   .hero {
     padding: 1rem;
   }
 
   .card-img-top {
-    height: 160px;
+    height: var(--anh-cao-mobile);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  .card:hover {
+    transform: none;
   }
 }
