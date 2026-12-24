@@ -69,5 +69,5 @@ Truy cập `http://localhost:8000` trên trình duyệt. Nhấn `Ctrl + C` để
 HTML5, CSS3 (Custom Properties, Transition, Media Queries) và JavaScript (DOM, classList, localStorage, matchMedia).
 
 ## 8. Demo
-![Demo](preview 1.png)
-![Demo](preview 2.png)
+![Demo](preview1.png)
+![Demo](preview2.png)
