@@ -48,15 +48,15 @@ Sau đó truy cập `http://localhost:8000`. Nhấn `Ctrl + C` để dừng máy
 - Giữ nguyên tên và vị trí các ảnh trong `images/`; tên tệp có phân biệt chữ hoa và chữ thường.
 - Ảnh đầu tiên được ưu tiên tải; hai ảnh còn lại tải trễ.
 - Bootstrap đang dùng đúng phiên bản alpha được khai báo trong đề/bài hiện tại, không tự ý thay bằng Bootstrap 5.
-- Các liên kết điều hướng trong trang trỏ đến những khu vực tương ứng. Các nút “Xem thêm” vẫn là liên kết mẫu vì bài chưa có trang chi tiết cho từng địa danh.
+- Các liên kết trên Navbar cuộn đến đúng khu vực Trang chủ, Điểm đến và Liên hệ; khi chọn mục trong Drawer, menu được yêu cầu đóng lại. Ba nút “Xem thêm” cuộn đến phần giới thiệu chi tiết tương ứng ở cuối trang.
 - Không cần JavaScript viết riêng; hành vi menu được cung cấp bởi Bootstrap bundle dạng module.
 
 ## 7. Checklist trước khi nộp
 - [ ] Bootstrap CSS và JavaScript tải thành công khi có Internet.
 - [ ] Menu hamburger mở và đóng Drawer được.
-- [ ] Ba thẻ địa danh hiển thị đủ ảnh, tiêu đề và mô tả.
+- [ ] Ba thẻ địa danh hiển thị đủ ảnh, tiêu đề và mô tả; nút “Xem thêm” mở đúng phần chi tiết.
 - [ ] Bố cục hiển thị tốt trên desktop, tablet và điện thoại.
-- [ ] Các liên kết menu cuộn đến đúng khu vực.
+- [ ] Các liên kết menu cuộn đến đúng khu vực và Drawer đóng sau khi chọn mục.
 - [ ] Có thể dùng phím Tab để nhận biết focus.
 - [ ] Thử bật Reduce Motion trong cài đặt hệ điều hành.
 
