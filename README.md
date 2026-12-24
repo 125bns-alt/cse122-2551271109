@@ -67,18 +67,18 @@ cse122-2551271109/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
-└── ex23/
-    ├── README.md
-    ├── index.html
-    ├── css/
-    │   └── style.css
-    └── images/
-        ├── 1-vinh-ha-long.jpg
-        ├── 2-son-doong.jpg
-        ├── 3-ban-gioc.jpg
-        ├── 4-fansipan.jpg
-        ├── 5-song-cuu-long.jpg
-        └── 6-phong-nha.jpg
+├── ex23/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-song-cuu-long.jpg
+│       └── 6-phong-nha.jpg
 └── ex24/
     ├── README.md
     ├── index.html
