@@ -1,1 +1,80 @@
-/* CSS styles for Exercise 27 */
+:root {
+  --mau-phu: #5c636a;
+  --mau-nen-toi: #121417;
+  --mau-nhan-sang: #ff8a93;
+}
+
+body {
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.site-footer {
+  padding: 1rem;
+  text-align: center;
+  color: var(--mau-phu);
+}
+
+@media (max-width: 768px) {
+  main.container {
+    padding-block: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  main.container {
+    padding: 1rem 0.75rem;
+  }
+
+  main h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .row.g-7 {
+    --bs-gutter-x: 1rem;
+    --bs-gutter-y: 1rem;
+  }
+
+  .card-img-top {
+    height: 150px;
+  }
+
+  .card-body,
+  .accordion-body,
+  .site-footer {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-phu: #adb5bd;
+  }
+
+  body {
+    background-color: var(--mau-nen-toi);
+  }
+
+  main h2.fg-danger {
+    color: var(--mau-nhan-sang);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  ::details-content {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
