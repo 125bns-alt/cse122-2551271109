@@ -70,3 +70,6 @@ Truy cập `http://localhost:8000`. Nhấn `Ctrl + C` để dừng máy chủ.
 - Họ và tên: Lê Châu An
 - Mã sinh viên: 2551271109
 - Môn học: CSE122 – Lập trình Web
+
+## 8. Demo giao diện
+![Demo](preview.png)
