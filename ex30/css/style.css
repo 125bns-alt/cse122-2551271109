@@ -1,1 +1,98 @@
-/* CSS styles for Exercise 30 */
+/* Bài 30: Admin Dashboard */
+:root {
+  --mau-phu: #5c636a;
+  --mau-nen-toi: #15181c;
+  --mau-sidebar-toi: #0b0d10;
+}
+
+.sidebar {
+  width: 230px;
+}
+
+header {
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Đầu thẻ nền trắng như ảnh mẫu */
+.card-header {
+  background-color: transparent;
+}
+
+.progress {
+  height: 6px;
+  margin-top: 0.75rem;
+}
+
+footer {
+  padding: 0.75rem 1rem;
+  color: var(--mau-phu);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  .row.min-vh-100 {
+    align-content: flex-start;
+  }
+
+  main.col {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    padding: 0.75rem;
+  }
+
+  .sidebar .nav {
+    margin-top: 0.75rem;
+  }
+
+  main.col {
+    padding: 0.75rem;
+  }
+
+  header h3 {
+    font-size: 1.25rem;
+  }
+
+  .row.mb-7 {
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .list-group-item {
+    gap: 0.5rem;
+    padding-inline: 0.75rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-phu: #adb5bd;
+  }
+
+  body {
+    background-color: var(--mau-nen-toi);
+  }
+
+  /* bg-inverse đảo thành nền sáng ở chế độ tối: giữ sidebar tối */
+  .sidebar {
+    background-color: var(--mau-sidebar-toi);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
