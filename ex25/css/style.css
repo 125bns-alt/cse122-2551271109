@@ -96,18 +96,3 @@
 .card-body .btn-outline {
   margin-top: auto;
 }
-
-/* ===== Phần thông tin chi tiết được mở bằng các nút Xem thêm ===== */
-.destination-detail {
-  padding: 1.25rem;
-  border: 1px solid #dee2e6;
-  border-radius: 0.75rem;
-  background: #fff;
-  color: #212529;
-  scroll-margin-top: 1.5rem;
-}
-
-.destination-detail:focus {
-  outline: 3px solid #0d6efd;
-  outline-offset: 3px;
-}
