@@ -1,1 +1,99 @@
-/* CSS styles for Exercise 28 */
+/* Bài 28: Carousel & Tabs */
+:root {
+  --mau-phu: #5c636a;
+  --mau-nen-toi: #15181c;
+  --chieu-cao-anh: 360px;
+}
+
+.container {
+  max-width: 900px;
+  padding-block: 1.5rem;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+}
+
+/* Safari: giữ góc bo khi ảnh trượt */
+#trinh {
+  isolation: isolate;
+  --bs-carousel-indicator-bg: #fff; /* chỉ mục luôn trắng trên ảnh, kể cả chế độ tối */
+}
+
+.carousel-item img {
+  height: var(--chieu-cao-anh);
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Hộp chú thích */
+.carousel-item .position-absolute {
+  width: max-content;
+  max-width: calc(100% - 2rem);
+}
+
+.carousel-item h5 {
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+footer {
+  padding: 0 1rem 1rem;
+  color: var(--mau-phu);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --chieu-cao-anh: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --chieu-cao-anh: 240px;
+  }
+
+  .container {
+    padding: 1rem 0.75rem;
+  }
+
+  h1 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+  }
+
+  .carousel-item .position-absolute,
+  .nav-link,
+  .tab-content {
+    font-size: 0.875rem;
+  }
+
+  .nav-link {
+    padding-inline: 0.75rem;
+  }
+
+  .tab-content {
+    padding: 1rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-phu: #adb5bd;
+  }
+
+  body {
+    background-color: var(--mau-nen-toi);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
