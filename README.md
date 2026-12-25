@@ -31,6 +31,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 23 | **Thư viện ảnh danh thắng Việt Nam** – CSS Grid, hiệu ứng Hover Zoom, lớp phủ chú thích và Responsive | [ex23](./ex23/) · [README](./ex23/README.md) |
 | 24 | **Bảng giá dịch vụ 3 gói (Pricing Table)** – CSS Grid 3 cột, thẻ Pro nổi bật bằng transform và box-shadow, Flexbox và Responsive | [ex24](./ex24/) · [README](./ex24/README.md) |
 | 25 | **CSE.TLU Travel – Khám phá Việt Nam** – Bootstrap Navbar, Drawer, Grid 12 cột và Card | [ex25](./ex25/) · [README](./ex25/README.md) |
+| 28 | **Khám phá điểm đến Việt Nam** – Bootstrap Carousel, điều hướng ảnh và Tabs thông tin | [ex28](./ex28/) · [README](./ex28/README.md) |
 
 ## Cấu trúc repository
 
@@ -85,15 +86,22 @@ cse122-2551271109/
 │   ├── index.html
 │   └── css/
 │       └── style.css
-└── ex25/
+├── ex25/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       └── 4-fansipan.jpg
+└── ex28/
     ├── README.md
     ├── index.html
     ├── css/
     │   └── style.css
     └── images/
-        ├── 1-vinh-ha-long.jpg
-        ├── 3-thac-ban-gioc.jpg
-        └── 4-fansipan.jpg
+        └── (bổ sung 3 ảnh theo README)
 ```
 
 *Lưu ý: Cấu trúc con có thể khác nhau tùy yêu cầu từng bài. Hãy xem README trong thư mục tương ứng để biết chính xác các tệp và tài nguyên cần thiết.*
