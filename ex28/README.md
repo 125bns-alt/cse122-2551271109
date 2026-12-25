@@ -24,24 +24,24 @@ ex28/
 ```
 
 ## Tài nguyên hình ảnh cần bổ sung
-Hiện tại thư mục `images/` chưa có ảnh thật (chỉ có `.gitkeep`), trong khi trang đang tham chiếu ba đường dẫn:
+Thư mục `images/` hiện đã có đủ ba ảnh và HTML đang tham chiếu đúng các đường dẫn sau:
 - `images/1-vinh-ha-long.jpg`
 - `images/2-son-doong.jpg`
 - `images/3-thac-ban-gioc.jpg`
 
-Hãy tải đúng ba ảnh vào thư mục `images/` và giữ nguyên tên tệp để ảnh hiển thị. Không cần thay đổi đường dẫn trong HTML nếu dùng đúng tên trên.
+Khi thay ảnh, hãy giữ nguyên tên tệp để không phải sửa đường dẫn trong HTML.
 
 ## Công nghệ sử dụng
 - HTML5
 - CSS3 (responsive, media queries, CSS variables)
-- Bootstrap 6.0.0-alpha.2 qua CDN
+- Bootstrap 6.0.0-alpha.2 qua CDN\n- Bootstrap Carousel và Nav Pills / Tab Content theo cấu trúc chi tiết của đề bài
 
 ## Cách chạy
 1. Mở thư mục `ex28` trong Visual Studio Code.
 2. Chạy `index.html` bằng Live Server.
 3. Cần kết nối Internet để tải Bootstrap từ CDN.
 
-## Kiểm tra sau khi bổ sung ảnh
+## Checklist kiểm tra
 - [ ] Cả ba ảnh hiển thị, không có biểu tượng ảnh lỗi.
 - [ ] Nút Trước/Tiếp và các chỉ mục chuyển đúng ảnh.
 - [ ] Ba tab Giới thiệu, Lịch trình, Chi phí chuyển đúng nội dung.
