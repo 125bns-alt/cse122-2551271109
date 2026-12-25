@@ -3,6 +3,7 @@
   --mau-phu: #5c636a;
   --mau-nen-toi: #15181c;
   --chieu-cao-anh: 360px;
+  --mau-focus: #0d6efd;
 }
 
 .container {
@@ -95,5 +96,39 @@ footer {
   *::after {
     scroll-behavior: auto !important;
     transition: none !important;
+  }
+}
+
+
+/* Tương tác bàn phím và trạng thái focus */
+:where(a, button, [role="tab"]):focus-visible {
+  outline: 3px solid var(--mau-focus);
+  outline-offset: 3px;
+  border-radius: 0.25rem;
+}
+
+.carousel-item img {
+  display: block;
+}
+
+/* Giữ nội dung tab dễ đọc trên màn hình nhỏ */
+.tab-content {
+  line-height: 1.65;
+}
+
+@media (max-width: 480px) {
+  .carousel-item .position-absolute {
+    width: calc(100% - 1.5rem);
+    max-width: none;
+    padding: 0.5rem 0.75rem !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  .carousel-item .position-absolute p {
+    font-size: 0.8rem;
+  }
+
+  .carousel-overlay-controls {
+    gap: 0.35rem;
   }
 }
