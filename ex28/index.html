@@ -3,28 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Khám phá điểm đến</title>
+  <meta name="description" content="Khám phá ba danh thắng nổi tiếng của Việt Nam qua bộ ảnh, lịch trình và chi phí tham khảo.">
+  <meta name="theme-color" content="#f8f9fa">
+  <title>Khám phá điểm đến Việt Nam</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="bg-1">
-  <main class="container">
+  <main class="container" id="trang-chu">
     <header>
       <h1 class="text-center fg-primary fw-bold">Khám phá điểm đến</h1>
     </header>
 
-    <section aria-label="Ảnh các điểm đến">
-      <div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow">
+    <section aria-label="Ảnh các điểm đến" class="mb-4">
+      <div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow" role="region" aria-roledescription="carousel" aria-label="Danh thắng Việt Nam">
         <div class="carousel-inner" aria-live="polite">
           <div class="carousel-item position-relative active">
-            <img src="images/1-vinh-ha-long.jpg" class="d-block w-100" alt="Vịnh Hạ Long" width="900" height="360">
+            <img src="images/1-vinh-ha-long.jpg" class="d-block w-100" alt="Vịnh Hạ Long" width="900" height="360" fetchpriority="high" decoding="async">
             <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
               <h5>Vịnh Hạ Long</h5>
               <p class="mb-0">Kỳ quan thiên nhiên thế giới</p>
             </div>
           </div>
           <div class="carousel-item position-relative">
-            <img src="images/2-son-doong.jpg" class="d-block w-100" alt="Hang Sơn Đoòng" width="900" height="360" loading="lazy">
+            <img src="images/2-son-doong.jpg" class="d-block w-100" alt="Hang Sơn Đoòng" width="900" height="360" loading="lazy" decoding="async">
             <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
               <h5>Hang Sơn Đoòng</h5>
               <p class="mb-0">Khám phá lòng đất kỳ vĩ</p>
@@ -57,7 +59,7 @@
       </div>
     </section>
 
-    <section aria-label="Thông tin hành trình">
+    <section aria-label="Thông tin hành trình" id="thong-tin">
       <div class="d-flex justify-content-center mt-9">
         <ul class="nav nav-pills" role="tablist">
           <li class="nav-item" role="presentation">
@@ -86,8 +88,8 @@
     </section>
   </main>
 
-  <footer class="text-center">
-    <p>Họ và tên sinh viên – Mã sinh viên · Lập trình Web CSE122 · Bài 28 · 2026</p>
+  <footer class="text-center" id="chan-trang">
+    <p class="mb-0">Lê Châu An · 2551271109 · CSE122 – Lập trình Web · Bài thực hành 28</p>
   </footer>
 
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
