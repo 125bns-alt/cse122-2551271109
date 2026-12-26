@@ -97,6 +97,13 @@ cse122-2551271109/
 │       ├── 1-vinh-ha-long.jpg
 │       ├── 3-thac-ban-gioc.jpg
 │       └── 4-fansipan.jpg
+├── ex26/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
 ├── ex27/
 │   ├── README.md
 │   ├── index.html
