@@ -66,3 +66,6 @@ Sau đó truy cập `http://localhost:8000`. Nhấn `Ctrl + C` để dừng máy
 - **Môn học:** CSE122 – Lập trình Web
 - **Bài thực hành:** EX25
 - **Repository:** [cse122-2551271109](https://github.com/125bns-alt/cse122-2551271109)
+
+## 9.Demo giao diện
+![Demo](preview.png)
