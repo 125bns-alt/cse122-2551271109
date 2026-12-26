@@ -1,7 +1,6 @@
 /* Bài 29: Bảng kết quả học tập & Phân trang */
 :root {
   --mau-phu: #5c636a;
-  --mau-nen-toi: #15181c;
 }
 
 .container {
@@ -66,16 +65,6 @@ footer {
   .page-link {
     padding: 0.375rem 0.625rem;
     font-size: 0.875rem;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --mau-phu: #adb5bd;
-  }
-
-  body {
-    background-color: var(--mau-nen-toi);
   }
 }
 
