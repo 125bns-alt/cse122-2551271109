@@ -34,8 +34,9 @@ Thư mục `images/` đã có đủ ba ảnh và HTML tham chiếu đúng các �
 
 ## Công nghệ sử dụng
 - HTML5
-- CSS3 (responsive, media queries, CSS variables)
-- Bootstrap 6.0.0-alpha.2 qua CDN\n- Bootstrap Carousel và Nav Pills / Tab Content theo cấu trúc chi tiết của đề bài
+- CSS3: media queries, CSS variables, focus-visible và hỗ trợ `prefers-reduced-motion`.
+- Bootstrap 6.0.0-alpha.2 qua CDN.
+- Bootstrap Carousel và Nav Pills / Tab Content.
 
 ## Cách chạy
 1. Mở thư mục `ex28` trong Visual Studio Code.
