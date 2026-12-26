@@ -32,6 +32,7 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 24 | **Bảng giá dịch vụ 3 gói (Pricing Table)** – CSS Grid 3 cột, thẻ Pro nổi bật bằng transform và box-shadow, Flexbox và Responsive | [ex24](./ex24/) · [README](./ex24/README.md) |
 | 25 | **CSE.TLU Travel – Khám phá Việt Nam** – Bootstrap Navbar, Drawer, Grid 12 cột và Card | [ex25](./ex25/) · [README](./ex25/README.md) |
 | 26 | **Form đăng ký CLB Lập trình Web** – Bootstrap 6, Grid biểu mẫu, kiểm tra dữ liệu và thông báo bằng JavaScript | [ex26](./ex26/) · [README](./ex26/README.md) |
+| 27 | **Danh lam thắng cảnh** – Bootstrap Card, Dialog và Accordion bằng HTML details | [ex27](./ex27/) · [README](./ex27/README.md) |
 | 28 | **Khám phá điểm đến Việt Nam** – Bootstrap Carousel, điều hướng ảnh và Tabs thông tin | [ex28](./ex28/) · [README](./ex28/README.md) |
 
 ## Cấu trúc repository
@@ -96,6 +97,16 @@ cse122-2551271109/
 │       ├── 1-vinh-ha-long.jpg
 │       ├── 3-thac-ban-gioc.jpg
 │       └── 4-fansipan.jpg
+├── ex27/
+│   ├── README.md
+│   ├── index.html
+│   ├── preview.png
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 2-son-doong.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
 └── ex28/
     ├── README.md
     ├── index.html
