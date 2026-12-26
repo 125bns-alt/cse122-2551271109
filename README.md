@@ -34,6 +34,8 @@ Repository lưu trữ các bài thực hành môn CSE122. Mỗi bài được đ
 | 26 | **Form đăng ký CLB Lập trình Web** – Bootstrap 6, Grid biểu mẫu, kiểm tra dữ liệu và thông báo bằng JavaScript | [ex26](./ex26/) · [README](./ex26/README.md) |
 | 27 | **Danh lam thắng cảnh** – Bootstrap Card, Dialog và Accordion bằng HTML details | [ex27](./ex27/) · [README](./ex27/README.md) |
 | 28 | **Khám phá điểm đến Việt Nam** – Bootstrap Carousel, điều hướng ảnh và Tabs thông tin | [ex28](./ex28/) · [README](./ex28/README.md) |
+| 29 | **Bảng dữ liệu sinh viên & Phân trang** – Bootstrap Table, Badge và JavaScript cập nhật trạng thái trang | [ex29](./ex29/) · [README](./ex29/README.md) |
+| 30 | **Bảng điều khiển quản trị CSE.TLU Admin** – Dashboard, Card, Progress, Badge và List Group | [ex30](./ex30/) · [README](./ex30/README.md) |
 
 ## Cấu trúc repository
 
@@ -114,13 +116,24 @@ cse122-2551271109/
 │       ├── 2-son-doong.jpg
 │       ├── 5-mekong.jpg
 │       └── 6-phong-nha.jpg
-└── ex28/
+├── ex28/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── (bổ sung 3 ảnh theo README)
+├── ex29/
+│   ├── README.md
+│   ├── index.html
+│   ├── preview.png
+│   └── css/
+│       └── style.css
+└── ex30/
     ├── README.md
     ├── index.html
-    ├── css/
-    │   └── style.css
-    └── images/
-        └── (bổ sung 3 ảnh theo README)
+    └── css/
+        └── style.css
 ```
 
 *Lưu ý: Cấu trúc con có thể khác nhau tùy yêu cầu từng bài. Hãy xem README trong thư mục tương ứng để biết chính xác các tệp và tài nguyên cần thiết.*
