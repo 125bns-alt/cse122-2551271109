@@ -59,11 +59,11 @@ ex29/
 
 ## Checklist kiểm tra
 - [ ] Tiêu đề và badge học kỳ hiển thị đúng.
-- [ ] Bảng có đủ 6 cột và 5 sinh viên.
+- [x] Bảng có đủ 6 cột và 5 sinh viên.
 - [ ] Màu trạng thái **Đạt** / **Thi lại** hiển thị đúng.
 - [ ] Bảng cuộn ngang được trên màn hình hẹp.
 - [ ] Bấm các số trang để thấy trạng thái `active` thay đổi.
-- [ ] **Trước** bị khóa ở trang 1; **Sau** bị khóa ở trang 3.
+- [x] **Trước** bị khóa ở trang 1; **Sau** bị khóa ở trang 3.
 - [ ] Dùng bàn phím có thể focus vùng bảng và các liên kết phân trang.
 
 ## Thông tin sinh viên
