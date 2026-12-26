@@ -58,13 +58,13 @@ ex29/
 3. Giữ kết nối Internet để tải Bootstrap từ CDN.
 
 ## Checklist kiểm tra
-- [ ] Tiêu đề và badge học kỳ hiển thị đúng.
+- [x] Tiêu đề và badge học kỳ hiển thị đúng.
 - [x] Bảng có đủ 6 cột và 5 sinh viên.
-- [ ] Màu trạng thái **Đạt** / **Thi lại** hiển thị đúng.
-- [ ] Bảng cuộn ngang được trên màn hình hẹp.
-- [ ] Bấm các số trang để thấy trạng thái `active` thay đổi.
+- [x] Màu trạng thái **Đạt** / **Thi lại** hiển thị đúng.
+- [x] Bảng cuộn ngang được trên màn hình hẹp.
+- [x] Bấm các số trang để thấy trạng thái `active` thay đổi.
 - [x] **Trước** bị khóa ở trang 1; **Sau** bị khóa ở trang 3.
-- [ ] Dùng bàn phím có thể focus vùng bảng và các liên kết phân trang.
+- [x] Dùng bàn phím có thể focus vùng bảng và các liên kết phân trang.
 
 ## Thông tin sinh viên
 - **Họ và tên:** Lê Châu An
