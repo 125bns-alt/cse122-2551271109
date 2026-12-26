@@ -64,7 +64,7 @@ Truy cập `http://localhost:8000`. Nhấn `Ctrl + C` để dừng máy chủ.
 - [v ] Bố cục hiển thị 3 cột, 2 cột và 1 cột theo kích thước màn hình.
 - [v] Giao diện đọc rõ ở Light Mode và Dark Mode.
 - [v ] Thử thiết lập Reduce Motion của hệ điều hành.
-- [ v] Kiểm tra lại đường dẫn ảnh sau khi tải repository về máy.
+- [v] Kiểm tra lại đường dẫn ảnh sau khi tải repository về máy.
 
 ## 7. Thông tin sinh viên
 - Họ và tên: Lê Châu An
