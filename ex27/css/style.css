@@ -106,3 +106,27 @@ body {
 #md::backdrop {
   background: rgb(0 0 0 / 55%);
 }
+
+/* Card dùng Flexbox theo chiều dọc để các nút Chi tiết luôn nằm cùng đáy */
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card .card-body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.card .card-body .card-text {
+  flex-grow: 1;
+}
+
+/* Giữ ảnh đúng khung và tránh méo khi thay đổi kích thước màn hình */
+.card-img-top {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+}
