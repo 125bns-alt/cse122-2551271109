@@ -1,44 +1,74 @@
 # Bài 29: Bảng dữ liệu sinh viên & Phân trang
 
 ## Ảnh demo
-
 ![Giao diện demo Bài 29](preview.png)
 
+## Giới thiệu
+Trang hiển thị bảng kết quả học tập của 5 sinh viên, kèm trạng thái đạt / thi lại và thanh phân trang minh họa. Giao diện được xây dựng bằng Bootstrap 6.0.0-alpha.2, kết hợp CSS riêng và JavaScript module.
+
 ## Mục tiêu bài học
-
-- Sử dụng Bootstrap 6 (6.0.0-alpha.2) để trình bày bảng dữ liệu.
+- Trình bày dữ liệu dạng bảng bằng Bootstrap.
 - Kết hợp `table-responsive`, `table-striped`, `table-hover` và `align-middle`.
-- Sử dụng `data-bs-theme="dark"` cho phần tiêu đề bảng.
-- Hiển thị trạng thái sinh viên bằng các badge theo theme.
-- Tạo thanh phân trang và cập nhật trang đang chọn bằng JavaScript module.
+- Dùng `data-bs-theme="dark"` cho phần tiêu đề bảng.
+- Hiển thị trạng thái bằng badge theo theme.
+- Xử lý trạng thái trang đang chọn bằng JavaScript.
 
-## Checklist đối chiếu yêu cầu
+## Thành phần chính
+- Tiêu đề **Bảng kết quả học tập** và badge **Học kỳ 2 - 2026**.
+- Bảng có 6 cột: STT, Mã SV, Họ và tên, Lớp, Điểm TB, Trạng thái.
+- Năm dòng dữ liệu sinh viên mẫu.
+- Badge **Đạt** và **Thi lại**.
+- Thanh phân trang gồm **Trước**, **1**, **2**, **3**, **Sau**.
+- Thông báo trạng thái trang bằng vùng `role="status"`.
 
-- [x] Nạp Bootstrap 6 CSS từ CDN và nạp `css/style.css` sau Bootstrap.
-- [x] Nạp Bootstrap Bundle bằng `type="module"`.
-- [x] Có tiêu đề **Bảng kết quả học tập** và badge **Học kỳ 2 - 2026**.
-- [x] Bảng có đủ 6 cột: #, Mã SV, Họ và tên, Lớp, Điểm TB, Trạng thái.
-- [x] Hiển thị đúng 5 sinh viên, mã sinh viên, lớp, điểm trung bình và trạng thái theo đề.
-- [x] Phần `thead` dùng `data-bs-theme="dark"`.
-- [x] Bảng dùng `table-responsive table-striped table-hover align-middle`.
-- [x] Trạng thái **Đạt** dùng `badge theme-success`; **Thi lại** dùng `badge theme-warning`.
-- [x] Có phân trang Trước, 1, 2, 3, Sau; trang 1 được chọn mặc định.
-- [x] JavaScript cập nhật lớp `active`, `aria-current` và trạng thái vô hiệu hóa của nút Trước/Sau.
-- [x] Có bố cục responsive và gợi ý vuốt ngang bảng trên màn hình nhỏ.
+## Chức năng phân trang
+JavaScript theo dõi trang hiện tại và cập nhật:
+- Lớp `active` trên số trang đang chọn.
+- Thuộc tính `aria-current="page"`.
+- Trạng thái vô hiệu hóa của nút **Trước** ở trang đầu và **Sau** ở trang cuối.
+- Thông báo trang hiện tại cho công nghệ hỗ trợ.
 
-> Ghi chú: Theo đề, phần JavaScript phân trang chỉ cần chuyển trạng thái trang đang chọn; dữ liệu bảng vẫn giữ nguyên 5 sinh viên mẫu.
+**Lưu ý theo cách triển khai hiện tại:** phân trang chỉ thay đổi trạng thái đang chọn trên thanh điều hướng; 5 dòng dữ liệu trong bảng không thay đổi theo trang. Đây là hành vi đã được ghi chú trong đề/phiên bản bài hiện tại, không phải phân trang dữ liệu thực tế.
+
+## Responsive và khả năng truy cập
+- Bảng nằm trong `table-responsive`, có thể cuộn ngang trên màn hình nhỏ.
+- Có hướng dẫn vuốt ngang bảng trên điện thoại.
+- Vùng bảng có thể nhận focus bằng bàn phím.
+- Các tiêu đề cột dùng `scope`; thanh phân trang có nhãn điều hướng.
+- CSS hỗ trợ `prefers-reduced-motion`.
+
+## Công nghệ sử dụng
+- HTML5, CSS3.
+- Bootstrap 6.0.0-alpha.2 qua jsDelivr CDN.
+- JavaScript dạng module viết trực tiếp trong `index.html`.
 
 ## Cấu trúc thư mục
-
 ```text
 ex29/
-├── index.html
 ├── README.md
+├── index.html
 ├── preview.png
 └── css/
     └── style.css
 ```
 
 ## Cách chạy
+1. Mở thư mục `ex29` trong Visual Studio Code.
+2. Mở `index.html` bằng Live Server hoặc trình duyệt.
+3. Giữ kết nối Internet để tải Bootstrap từ CDN.
 
-Mở `index.html` bằng Live Server trong VS Code hoặc mở trực tiếp bằng trình duyệt khi có kết nối Internet để tải Bootstrap từ CDN.
+## Checklist kiểm tra
+- [ ] Tiêu đề và badge học kỳ hiển thị đúng.
+- [ ] Bảng có đủ 6 cột và 5 sinh viên.
+- [ ] Màu trạng thái **Đạt** / **Thi lại** hiển thị đúng.
+- [ ] Bảng cuộn ngang được trên màn hình hẹp.
+- [ ] Bấm các số trang để thấy trạng thái `active` thay đổi.
+- [ ] **Trước** bị khóa ở trang 1; **Sau** bị khóa ở trang 3.
+- [ ] Dùng bàn phím có thể focus vùng bảng và các liên kết phân trang.
+
+## Thông tin sinh viên
+- **Họ và tên:** Lê Châu An
+- **Mã sinh viên:** 2551271109
+- **Môn học:** CSE122 – Lập trình Web
+- **Bài thực hành:** 29
+- **Repository:** [cse122-2551271109](https://github.com/125bns-alt/cse122-2551271109)
