@@ -65,11 +65,11 @@ ex30/
 3. Giữ kết nối Internet để tải Bootstrap từ CDN.
 
 ## Checklist kiểm tra
-- [ ] Sidebar hiển thị đúng và menu Tổng quan được đánh dấu active.
-- [ ] Bốn thẻ thống kê hiển thị đủ số liệu và thanh tiến độ.
-- [ ] Khối tiến độ hiển thị đủ bốn chương và trạng thái.
-- [ ] Trên màn hình nhỏ, sidebar nằm phía trên nội dung và không gây tràn ngang.
-- [ ] Thử bật chế độ tối của hệ điều hành để kiểm tra màu nền.
+- [x] Sidebar hiển thị đúng và menu Tổng quan được đánh dấu active.
+- [x] Bốn thẻ thống kê hiển thị đủ số liệu và thanh tiến độ.
+- [x] Khối tiến độ hiển thị đủ bốn chương và trạng thái.
+- [x] Trên màn hình nhỏ, sidebar nằm phía trên nội dung và không gây tràn ngang.
+- [x] Thử bật chế độ tối của hệ điều hành để kiểm tra màu nền.
 - [x] Nút và các liên kết được hiểu là thành phần giao diện mẫu, chưa có xử lý nghiệp vụ.
 
 ## Thông tin sinh viên
