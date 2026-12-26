@@ -70,7 +70,7 @@ ex30/
 - [ ] Khối tiến độ hiển thị đủ bốn chương và trạng thái.
 - [ ] Trên màn hình nhỏ, sidebar nằm phía trên nội dung và không gây tràn ngang.
 - [ ] Thử bật chế độ tối của hệ điều hành để kiểm tra màu nền.
-- [ ] Nút và các liên kết được hiểu là thành phần giao diện mẫu, chưa có xử lý nghiệp vụ.
+- [x] Nút và các liên kết được hiểu là thành phần giao diện mẫu, chưa có xử lý nghiệp vụ.
 
 ## Thông tin sinh viên
 - **Họ và tên:** Lê Châu An
