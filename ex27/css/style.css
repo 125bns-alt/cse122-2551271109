@@ -78,3 +78,31 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+
+/* Tăng khả năng nhận biết phần tử đang được chọn bằng bàn phím */
+:where(button, summary, a):focus-visible {
+  outline: 3px solid #0d6efd;
+  outline-offset: 3px;
+}
+
+/* Giữ nút Chi tiết nhất quán và dễ thao tác */
+.card .btn-solid {
+  min-height: 2.5rem;
+  cursor: pointer;
+}
+
+/* Đảm bảo ảnh không tạo khoảng trống dạng inline */
+.card-img-top {
+  display: block;
+}
+
+/* Hộp thoại không vượt quá chiều rộng màn hình */
+#md {
+  width: min(32rem, calc(100% - 2rem));
+  max-width: calc(100% - 2rem);
+}
+
+#md::backdrop {
+  background: rgb(0 0 0 / 55%);
+}
