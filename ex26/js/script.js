@@ -8,9 +8,11 @@
   const maSvEl = document.getElementById('maSv');
   const lopEl = document.getElementById('lop');
 
-  // Ô chỉ gồm khoảng trắng vẫn qua được "required" của trình duyệt, nên kiểm tra thêm
+  // Ô chỉ gồm khoảng trắng vẫn qua được required, nên cần kiểm tra thêm
   function kiemTraKhoangTrang(oNhap) {
-    oNhap.setCustomValidity(oNhap.value.trim() ? '' : 'Vui lòng nhập nội dung, không chỉ gồm khoảng trắng');
+    oNhap.setCustomValidity(
+      oNhap.value.trim() ? '' : 'Vui lòng nhập nội dung, không chỉ gồm khoảng trắng.'
+    );
   }
 
   [hoTenEl, maSvEl].forEach((oNhap) => {
@@ -22,6 +24,10 @@
     ketQuaEl.textContent = '';
   }
 
+  // Nếu người dùng sửa biểu mẫu sau khi đăng ký, ẩn kết quả cũ để tránh gây nhầm lẫn
+  formEl.addEventListener('input', anKetQua);
+  formEl.addEventListener('change', anKetQua);
+
   // Gửi biểu mẫu: chặn tải lại trang, kiểm tra rồi hiện thông báo
   formEl.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -31,7 +37,7 @@
 
     if (!formEl.checkValidity()) {
       anKetQua();
-      formEl.reportValidity(); // hiện lỗi và đưa con trỏ về ô chưa hợp lệ đầu tiên
+      formEl.reportValidity();
       return;
     }
 
@@ -40,13 +46,13 @@
     const lop = lopEl.value;
     const kyNang = formEl.elements.kn.value;
 
-    // textContent: an toàn, không chèn HTML từ dữ liệu người dùng nhập
+    // textContent giúp hiển thị an toàn dữ liệu do người dùng nhập
     ketQuaEl.textContent =
       'Đăng ký thành công: ' + hoTen + ' (' + maSv + ' - ' + lop + ') | Kỹ năng: ' + kyNang;
     ketQuaEl.classList.remove('d-none');
   });
 
-  // Bấm "Nhập lại": ẩn hộp thông báo
+  // Nút reset đưa form về mặc định và ẩn thông báo kết quả
   formEl.addEventListener('reset', () => {
     anKetQua();
     hoTenEl.setCustomValidity('');
