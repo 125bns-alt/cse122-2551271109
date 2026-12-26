@@ -1,25 +1,30 @@
 /* Tuỳ chỉnh bổ sung cho Bootstrap 6.
-   File này nạp SAU bootstrap.min.css; Bootstrap 6 dùng cascade layers nên CSS
-   viết ngoài layer ở đây luôn được ưu tiên, không cần !important. */
+   File này nạp sau bootstrap.min.css; giữ phần lớn giao diện theo utility
+   và component Bootstrap để không lệch thiết kế mẫu của đề. */
 
-/* Thẻ biểu mẫu: rộng tối đa 720px, căn giữa nhờ mx-auto */
+/* Thẻ biểu mẫu ở giữa khung nền: kích thước gần với ảnh mục tiêu 1280px */
 .club-card {
-  max-width: 720px;
+  width: 100%;
+  max-width: 560px;
 }
 
-/* Tiêu đề dùng thẻ <h1> để đúng ngữ nghĩa: bỏ khoảng cách dưới mặc định của h1 */
+/* Tiêu đề dùng h1 để đúng ngữ nghĩa; loại bỏ khoảng cách dưới mặc định */
 .club-card .card-header {
   margin-bottom: 0;
 }
 
-/* Ô mục tiêu chỉ cho kéo giãn chiều dọc, tránh phá vỡ bố cục khi kéo ngang */
+/* Ô mục tiêu chỉ cho kéo giãn chiều dọc, tránh phá vỡ bố cục */
 .club-card textarea.form-control {
   resize: vertical;
 }
 
-/* ===== Responsive: điện thoại ===== */
-@media (max-width: 480px) {
+/* Bảo đảm form không tràn ngang trên điện thoại */
+@media (max-width: 575.98px) {
   .club-card .card-body {
     padding: 1rem;
+  }
+
+  .club-card .card-header {
+    font-size: 1rem;
   }
 }
