@@ -3,6 +3,8 @@
 ## Giới thiệu
 Trang giới thiệu sáu kỳ quan và danh thắng thiên nhiên Việt Nam. Nội dung các thẻ được tạo tự động từ một mảng dữ liệu đối tượng JavaScript, kết hợp CSS Grid để trình bày thành lưới 3 cột trên màn hình lớn.
 
+![Ảnh xem trước bài 14](preview.png)
+
 ## Mục tiêu bài học
 - Lưu dữ liệu các địa danh trong mảng đối tượng JavaScript.
 - Dùng JavaScript tạo các phần tử HTML và đưa nội dung vào DOM.
@@ -22,6 +24,7 @@ Trang giới thiệu sáu kỳ quan và danh thắng thiên nhiên Việt Nam. N
 - Đoạn dẫn nhập màu xanh đậm, in nghiêng và có đường kẻ dưới.
 - Lưới 3 cột trên màn hình lớn, 2 cột khi chiều rộng dưới 760px và 1 cột khi dưới 480px.
 - Ảnh mỗi thẻ cao 150px, dùng `object-fit: cover` và viền đáy xanh lá 3px.
+- Chân trang nền `#2E7D32` ghi thông tin sinh viên, môn học và năm thực hiện.
 - Tiêu đề từng thẻ được đánh số từ 1 đến 6, kèm mô tả.
 
 ## Cách hoạt động của JavaScript
@@ -41,6 +44,7 @@ ex14/
 │   └── style.css
 ├── js/
 │   └── script.js
+├── preview.png
 └── images/
     ├── 1-vinh-ha-long.jpg
     ├── 2-son-doong.jpg
@@ -49,6 +53,17 @@ ex14/
     ├── 5-mekong.jpg
     └── 6-phong-nha.jpg
 ```
+
+## Cài đặt
+Không cần cài thư viện. Cần có Git và Python 3.
+
+```bash
+git clone https://github.com/125bns-alt/cse122-2551271109.git
+cd cse122-2551271109/ex14
+python -m http.server 8000
+```
+
+Sau đó mở `http://localhost:8000`.
 
 ## Cách chạy
 1. Mở thư mục `ex14` trong Visual Studio Code.
