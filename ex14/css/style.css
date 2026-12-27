@@ -85,3 +85,36 @@ header h1 {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Trạng thái dự phòng nếu một tệp ảnh không tải được */
+.the img.anh-loi {
+  background: #f1f5f1;
+  color: #1b5e20;
+  object-fit: contain;
+  padding: 1rem;
+}
+
+/* Hiệu ứng nhẹ, không làm thay đổi bố cục mẫu của đề */
+.the {
+  box-shadow: 0 1px 3px rgb(0 0 0 / 5%);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .the:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgb(0 0 0 / 10%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
