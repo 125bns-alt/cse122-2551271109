@@ -26,9 +26,10 @@ Trang giới thiệu sáu kỳ quan và danh thắng thiên nhiên Việt Nam. N
 
 ## Cách hoạt động của JavaScript
 - Dữ liệu được lưu trong mảng `danhSachKyQuan` tại `js/script.js`.
+- Sáu thẻ cũng được viết sẵn trong `index.html` để vẫn hiển thị khi JavaScript không chạy.
 - Hàm `taoTheKyQuan()` tạo từng thẻ `article`, ảnh, tiêu đề và mô tả.
 - Hàm `hienThiKyQuan()` kết xuất sáu thẻ vào phần tử `.luoi-ky-quan`.
-- Đường dẫn ảnh được phân giải dựa trên thư mục của `script.js`, giúp tránh nhầm thư mục gốc khi chạy bài trong thư mục con.
+- Đường dẫn ảnh được tính tương đối từ `index.html`.
 - Ảnh đầu tiên được ưu tiên tải; các ảnh còn lại tải trễ. Nếu ảnh lỗi, trang ghi thông tin lỗi trong Console và giữ vùng ảnh để dễ nhận biết.
 
 ## Cấu trúc thư mục
