@@ -1,5 +1,13 @@
 'use strict';
 
+// Xác định thư mục gốc của bài từ chính vị trí script.js.
+// Cách này vẫn đúng khi bài được mở trong thư mục con hoặc GitHub Pages.
+const scriptDangChay = document.currentScript;
+const thuMucBai = scriptDangChay
+  ? new URL('../', scriptDangChay.src)
+  : new URL('./', window.location.href);
+
+
 // Danh sách 6 kỳ quan và đường dẫn ảnh tương đối với thư mục ex14.
 const danhSachKyQuan = [
   {
@@ -40,15 +48,21 @@ function taoTheKyQuan(kyQuan, viTri) {
   article.className = 'the';
 
   const img = document.createElement('img');
-  img.src = kyQuan.anh;
+  img.src = new URL(kyQuan.anh, thuMucBai).href;
   img.alt = kyQuan.ten;
-  img.loading = 'lazy';
+  img.width = 900;
+  img.height = 600;
+  img.loading = viTri === 0 ? 'eager' : 'lazy';
+  img.decoding = 'async';
+  if (viTri === 0) {
+    img.fetchPriority = 'high';
+  }
 
   // Hiện thông báo nếu đường dẫn ảnh sai hoặc ảnh không tải được.
   img.addEventListener('error', function () {
-    this.alt = 'Không tải được ảnh: ' + kyQuan.ten;
-    this.style.display = 'none';
-    console.error('Không tìm thấy ảnh:', kyQuan.anh);
+    this.alt = 'Ảnh chưa tải được: ' + kyQuan.ten;
+    this.classList.add('anh-loi');
+    console.error('Không tải được ảnh:', this.src);
   });
 
   const heading = document.createElement('h2');
