@@ -46,6 +46,20 @@ cse122-2551271109/
 ├── ex01/
 ├── ex02/
 ├── ...
+├── ex14/
+│   ├── README.md
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
 ├── ex17/
 ├── ex18/
 ├── ex19/
