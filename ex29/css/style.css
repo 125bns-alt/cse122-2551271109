@@ -1,4 +1,4 @@
-/* Bài 29: Bảng kết quả học tập & Phân trang */
+
 :root {
   --mau-phu: #5c636a;
 }
@@ -13,7 +13,7 @@ header {
   gap: 0.5rem;
 }
 
-/* Gợi ý cuộn, chỉ hiện trên điện thoại */
+
 .goi-y-cuon {
   display: none;
   color: var(--mau-phu);
@@ -24,7 +24,7 @@ header {
   white-space: nowrap;
 }
 
-/* Cột # không in đậm như ảnh mẫu */
+
 tbody th {
   font-weight: 400;
 }
