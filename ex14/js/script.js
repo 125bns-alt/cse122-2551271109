@@ -1,12 +1,7 @@
 'use strict';
 
-// Xác định thư mục gốc của bài từ chính vị trí script.js.
-// Cách này vẫn đúng khi bài được mở trong thư mục con hoặc GitHub Pages.
-const scriptDangChay = document.currentScript;
-const thuMucBai = scriptDangChay
-  ? new URL('../', scriptDangChay.src)
-  : new URL('./', window.location.href);
-
+// Ảnh dùng đường dẫn tương đối từ index.html trong thư mục ex14.
+// Khi mở ex14/index.html, trình duyệt tự tìm ảnh trong ex14/images/.
 
 // Danh sách 6 kỳ quan và đường dẫn ảnh tương đối với thư mục ex14.
 const danhSachKyQuan = [
@@ -48,7 +43,7 @@ function taoTheKyQuan(kyQuan, viTri) {
   article.className = 'the';
 
   const img = document.createElement('img');
-  img.src = new URL(kyQuan.anh, thuMucBai).href;
+  img.src = kyQuan.anh;
   img.alt = kyQuan.ten;
   img.width = 900;
   img.height = 600;
