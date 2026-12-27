@@ -78,3 +78,6 @@ ex30/
 - **Môn học:** CSE122 – Lập trình Web
 - **Bài thực hành:** 30
 - **Repository:** [cse122-2551271109](https://github.com/125bns-alt/cse122-2551271109)
+
+## Demo
+![Demo](preview.png)
